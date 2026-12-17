@@ -1,4 +1,4 @@
-const CACHE_NAME = "japanese-app-offline-v1";
+const CACHE_NAME = "japanese-app-offline-v2";
 const ASSETS = [
   "./",
   "./index.html",

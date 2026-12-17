@@ -1145,5 +1145,189 @@ window.UNIT05_QUIZ = [
     ],
     answer: 0,
     explanation: "体を壊す (làm hỏng sức khỏe). Cốc vỡ là 割る, phá vỡ lời hứa/xé vở là 破る."
+  },
+
+  // =========================================================================
+  // PHẦN G: BỔ SUNG ĐẦY ĐỦ 100% TỪ VỰNG 411 ~ 510 (18 TỪ CÒN LẠI)
+  // =========================================================================
+  {
+    id: "m3-24",
+    mondai: "m3",
+    range: "411-460",
+    wordId: 444,
+    prompt: "学校[がっこう]で弱[よわ]い子[こ]を（　　　）はいけない。",
+    options: ["いじめて", "だまして", "ゆずって", "たすけて"],
+    answer: 0,
+    explanation: "いじめる (bắt nạt). Dịch: Không được bắt nạt bạn yếu hơn ở trường."
+  },
+  {
+    id: "m3-25",
+    mondai: "m3",
+    range: "411-460",
+    wordId: 448,
+    prompt: "夜道[よみち]を歩[ある]いていたら、いきなり知[し]らない男[おとこ]に（　　　）。",
+    options: ["刺さった", "刺された", "隠れた", "埋まった"],
+    answer: 1,
+    explanation: "刺す〈他〉(đâm) → thể bị động 刺された (bị đâm)."
+  },
+  {
+    id: "m1-17",
+    mondai: "m1",
+    range: "411-460",
+    wordId: 449,
+    prompt: "ゴキブリをスリッパでたたいて<u>殺した</u>。",
+    options: ["さした", "ころした", "かくした", "ぬすんだ"],
+    answer: 1,
+    explanation: "殺す = ころす (SÁT - giết, đập chết)."
+  },
+  {
+    id: "m3-26",
+    mondai: "m3",
+    range: "411-460",
+    wordId: 452,
+    prompt: "大雨[おおあめ]で山[やま]がくずれて、家[いえ]が（　　　）しまった。",
+    options: ["うめて", "うまって", "つめて", "かこんで"],
+    answer: 1,
+    explanation: "家「が」埋まる〈自〉(ngôi nhà bị chôn vùi). Có trợ từ が nên dùng tự động từ."
+  },
+  {
+    id: "m3-27",
+    mondai: "m3",
+    range: "411-460",
+    wordId: 456,
+    prompt: "朝[あさ]早[はや]く起[お]きて、弁当箱[べんとうばこ]にごはんを（　　　）。",
+    options: ["つまった", "つめた", "うまった", "かこんだ"],
+    answer: 1,
+    explanation: "弁当箱にごはん「を」詰める〈他〉(xới cơm xếp vào hộp bento)."
+  },
+  {
+    id: "m3-28",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 469,
+    prompt: "この計算[けいさん]は（　　　）いるようですよ。もう一回[いっかい]見[み]てください。",
+    options: ["間違って", "間違えて", "繰り返して", "試して"],
+    answer: 0,
+    explanation: "計算「が／は」間違っている〈自〉(phép tính này đang bị sai)."
+  },
+  {
+    id: "m2-15",
+    mondai: "m2",
+    range: "461-510",
+    wordId: 474,
+    prompt: "店[みせ]の前[まえ]に大[おお]きな看板[かんばん]が<u>（たって）</u>いる。",
+    options: ["建って", "立って", "育って", "閉じて"],
+    answer: 1,
+    explanation: "Biển hiệu/người đứng dựng lên dùng 立つ (LẬP). 建つ (KIẾN) dùng cho nhà cửa, công trình xây dựng."
+  },
+  {
+    id: "m2-16",
+    mondai: "m2",
+    range: "461-510",
+    wordId: 476,
+    prompt: "家[いえ]の前[まえ]に大[おお]きなマンションが<u>（たった）</u>。",
+    options: ["立った", "建った", "育った", "生えた"],
+    answer: 1,
+    explanation: "Chung cư/tòa nhà được xây lên dùng 建つ (KIẾN)."
+  },
+  {
+    id: "m3-29",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 481,
+    prompt: "彼[かれ]は最近[さいきん]、おしゃれのためにひげを（　　　）いる。",
+    options: ["生えて", "生やして", "育てて", "曲げて"],
+    answer: 1,
+    explanation: "ひげ「を」生やす〈他〉(nuôi râu / để râu)."
+  },
+  {
+    id: "m3-30",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 483,
+    prompt: "どろ遊[あそ]びをして、新[あたら]しい服[ふく]を（　　　）しまった。",
+    options: ["汚れて", "汚して", "濡れて", "壊れて"],
+    answer: 1,
+    explanation: "服「を」汚す〈他〉(làm bẩn quần áo)."
+  },
+  {
+    id: "m3-31",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 484,
+    prompt: "（　　　）時計[とけい]を店[みせ]で直[なお]してもらった。",
+    options: ["壊した", "壊れた", "折った", "破った"],
+    answer: 1,
+    explanation: "壊れた時計 (chiếc đồng hồ bị hỏng)."
+  },
+  {
+    id: "m3-32",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 487,
+    prompt: "卵[たまご]を（　　　）ボウルに入[い]れてください。",
+    options: ["割れて", "割って", "折って", "破って"],
+    answer: 1,
+    explanation: "卵「を」割る〈他〉(đập trứng)."
+  },
+  {
+    id: "m3-33",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 488,
+    prompt: "昨夜[さくや]の強[つよ]い風[かぜ]で、庭[にわ]の木[き]の枝[えだ]が（　　　）。",
+    options: ["折った", "折れた", "割れた", "破れた"],
+    answer: 1,
+    explanation: "木の枝「が」折れた〈自〉(cành cây bị gãy)."
+  },
+  {
+    id: "m3-34",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 490,
+    prompt: "くぎに引っかけて、ズボンが（　　　）しまった。",
+    options: ["破って", "破れて", "割れて", "折れて"],
+    answer: 1,
+    explanation: "ズボン／服「が」破れる〈自〉(quần áo bị rách)."
+  },
+  {
+    id: "m3-35",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 493,
+    prompt: "重[おも]い荷物[にもつ]を持[も]つときは、ひざを（　　　）持[も]ち上[あ]げてください。",
+    options: ["曲がって", "曲げて", "折って", "外して"],
+    answer: 1,
+    explanation: "ひざ「を」曲げる〈他〉(gập/khuỵu đầu gối)."
+  },
+  {
+    id: "m3-36",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 497,
+    prompt: "公園[こうえん]で、子[こ]どもの乗[の]ったブランコを（　　　）遊[あそ]ばせた。",
+    options: ["ゆれて", "ゆらして", "ながして", "ぬらして"],
+    answer: 1,
+    explanation: "ブランコ「を」揺らす〈他〉(đẩy xích đu đung đưa)."
+  },
+  {
+    id: "m3-37",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 498,
+    prompt: "町[まち]の中心[ちゅうしん]を大[おお]きな川[かわ]が（　　　）いる。",
+    options: ["流して", "流れて", "揺れて", "濡れて"],
+    answer: 1,
+    explanation: "川「が」流れている〈自〉(con sông đang chảy qua)."
+  },
+  {
+    id: "m3-38",
+    mondai: "m3",
+    range: "461-510",
+    wordId: 501,
+    prompt: "お茶[ちゃ]をこぼして、大切[たいせつ]な書類[しょるい]を（　　　）しまった。",
+    options: ["ぬれて", "ぬらして", "よごれて", "ながれて"],
+    answer: 1,
+    explanation: "書類「を」濡らす〈他〉(làm ướt tài liệu)."
   }
 ];
