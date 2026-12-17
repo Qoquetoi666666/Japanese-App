@@ -86,7 +86,12 @@
   function typeBadgeHTML(type) {
     if (type === "自") return `<span class="badge badge-ji">〈自〉Tự động từ</span>`;
     if (type === "他") return `<span class="badge badge-ta">〈他〉Tha động từ</span>`;
-    return `<span class="badge badge-both">〈自/他〉Cả hai</span>`;
+    if (type === "自/他") return `<span class="badge badge-both">〈自/他〉Cả hai</span>`;
+    if (type === "名") return `<span class="badge badge-ji">〈名〉Danh từ</span>`;
+    if (type === "名・スル") return `<span class="badge badge-both">〈名・スル〉Danh động từ</span>`;
+    if (type === "イ形") return `<span class="badge badge-ta">〈イ形〉Tính từ đuôi い</span>`;
+    if (type === "ナ形") return `<span class="badge badge-both">〈ナ形〉Tính từ đuôi な</span>`;
+    return `<span class="badge badge-particle">${type || ""}</span>`;
   }
 
   function shuffleArray(arr) {
@@ -128,6 +133,7 @@
   const quizModeGrid = document.getElementById("quizModeGrid");
   const quizRunner = document.getElementById("quizRunner");
   const quizRangeSelect = document.getElementById("quizRangeSelect");
+  const quizCountSelect = document.getElementById("quizCountSelect");
   const quizModeStyle = document.getElementById("quizModeStyle");
   const quizOrderSelect = document.getElementById("quizOrderSelect");
 
@@ -208,6 +214,7 @@
       .join("");
     rangeFilter.innerHTML = opts;
     exampleRangeFilter.innerHTML = opts;
+    quizRangeSelect.innerHTML = opts;
   }
 
   lessonSelect.addEventListener("change", () => {
@@ -297,7 +304,7 @@
                 <span class="vocab-num">#${w.id}</span>
                 <span class="vocab-kanji">${w.kanji}</span>
                 <span class="vocab-kana">${w.kana}</span>
-                <span class="badge badge-particle">${w.particle}</span>
+                ${w.particle ? `<span class="badge badge-particle">${w.particle}</span>` : ""}
                 ${typeBadgeHTML(w.type)}
               </div>
               <div class="vocab-actions">
@@ -564,13 +571,7 @@
       return pool.filter((q) => state.wrongQuiz[q.id]);
     }
 
-    if (range === "411-440") {
-      pool = pool.filter((q) => q.wordId >= 411 && q.wordId <= 440);
-    } else if (range === "411-460") {
-      pool = pool.filter((q) => q.wordId >= 411 && q.wordId <= 460);
-    } else if (range === "461-510") {
-      pool = pool.filter((q) => q.wordId >= 461 && q.wordId <= 510);
-    }
+    pool = pool.filter((q) => inSelectedRange(q.wordId, range));
 
     if (modeId !== "mixed") {
       pool = pool.filter((q) => q.mondai === modeId);
@@ -584,26 +585,29 @@
     const teacherCount = allQuiz.filter((q) => q.teacherForm).length;
     const wrongCount = allQuiz.filter((q) => state.wrongQuiz[q.id]).length;
 
-    const modes = [
-      {
+    const modes = [];
+    if (teacherCount > 0) {
+      modes.push({
         id: "teacher",
         featured: true,
         tag: "⭐ CHUẨN FORM THẦY CHO (411-440)",
         title: `Đề luyện tập chuẩn Form thầy (${teacherCount} câu)`,
         desc: "Đầy đủ các dạng câu hỏi giống hệt đề 411-440 thầy giao: điền từ tự/tha động từ, phân biệt chữ Hán (変える/換える/代える), đồng nghĩa và cách dùng từ."
-      },
+      });
+    }
+    modes.push(
       {
         id: "mixed",
-        featured: false,
+        featured: teacherCount === 0,
         tag: "JLPT N3 • TỔNG HỢP 5 MONDAI",
-        title: `Đề tổng hợp toàn bộ Unit (${filterQuizPool("mixed").length} câu)`,
-        desc: "Trộn đủ 5 dạng bài thi JLPT N3 (漢字読み, 表記, 文脈規定, 言い換え類義, 用法) theo phạm vi bạn chọn ở trên."
+        title: `Đề tổng hợp (${filterQuizPool("mixed").length} câu)`,
+        desc: "Trộn đủ 5 dạng bài thi JLPT N3 (漢字読み, 表記, 文脈規定, 言い換え類義, 用法) theo phạm vi và số câu bạn chọn ở trên."
       },
       {
         id: "m1",
         tag: MONDAI_META.m1.code,
         title: `${MONDAI_META.m1.title} (${filterQuizPool("m1").length} câu)`,
-        desc: "Luyện đọc chính xác âm Hiragana của các động từ Kanji trọng tâm JLPT N3."
+        desc: "Luyện đọc chính xác âm Hiragana của các từ vựng Kanji trọng tâm JLPT N3."
       },
       {
         id: "m2",
@@ -615,19 +619,19 @@
         id: "m3",
         tag: MONDAI_META.m3.code,
         title: `${MONDAI_META.m3.title} (${filterQuizPool("m3").length} câu)`,
-        desc: "Điền từ vào chỗ trống theo ngữ cảnh, trọng tâm phân biệt Tự động từ 〈自〉 & Tha động từ 〈他〉."
+        desc: "Điền từ vào chỗ trống theo ngữ cảnh, trọng tâm phân biệt Tự động từ 〈自〉, Tha động từ 〈他〉 & cụm từ cố định."
       },
       {
         id: "m4",
         tag: MONDAI_META.m4.code,
         title: `${MONDAI_META.m4.title} (${filterQuizPool("m4").length} câu)`,
-        desc: "Tìm từ đồng nghĩa / gần nghĩa nhất (giống câu マイクを取る → 握る, 確かめる → 確認する...)."
+        desc: "Tìm từ đồng nghĩa / gần nghĩa nhất chuẩn cấu trúc JLPT N3."
       },
       {
         id: "m5",
         tag: MONDAI_META.m5.code,
         title: `${MONDAI_META.m5.title} (${filterQuizPool("m5").length} câu)`,
-        desc: "Chọn câu đặt đúng cách dùng của từ (giống câu 近づく, 引く trong đề thầy cho)."
+        desc: "Chọn câu đặt đúng cách dùng của từ trong ngữ cảnh thực tế (giống đề thầy cho)."
       },
       {
         id: "wrong",
@@ -635,7 +639,7 @@
         title: `Làm lại các câu từng sai (${wrongCount} câu)`,
         desc: "Tự động lưu lại các câu bạn làm sai để tập trung ôn đến khi làm đúng 100%."
       }
-    ];
+    );
 
     quizModeGrid.innerHTML = modes
       .map(
@@ -677,6 +681,14 @@
 
     if (quizOrderSelect.value === "shuffle") {
       pool = shuffleArray(pool);
+    }
+
+    const limitVal = quizCountSelect.value;
+    if (limitVal !== "all" && modeId !== "teacher") {
+      const n = Number(limitVal);
+      if (n > 0 && pool.length > n) {
+        pool = pool.slice(0, n);
+      }
     }
 
     activeQuiz = {

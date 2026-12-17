@@ -66,11 +66,15 @@
         </div>
         <div class="toolbar-row">
           <select id="rangeFilter" class="filter-select" aria-label="Lọc theo phạm vi từ"></select>
-          <select id="typeFilter" class="filter-select" aria-label="Lọc loại động từ">
+          <select id="typeFilter" class="filter-select" aria-label="Lọc loại từ">
             <option value="all">Loại từ: Tất cả</option>
             <option value="自">Tự động từ 〈自〉</option>
             <option value="他">Tha động từ 〈他〉</option>
             <option value="自/他">Cả hai 〈自/他〉</option>
+            <option value="名">Danh từ 〈名〉</option>
+            <option value="名・スル">Danh động từ 〈名・スル〉</option>
+            <option value="イ形">Tính từ đuôi い 〈イ形〉</option>
+            <option value="ナ形">Tính từ đuôi な 〈ナ形〉</option>
           </select>
           <select id="statusFilter" class="filter-select" aria-label="Lọc trạng thái học">
             <option value="all">Trạng thái: Tất cả</option>
@@ -108,11 +112,12 @@
         <div class="toolbar" style="margin-bottom:18px;">
           <div class="toolbar-row">
             <strong>Cấu hình bài luyện tập:</strong>
-            <select id="quizRangeSelect" class="filter-select">
-              <option value="all">Phạm vi: Toàn bộ bài (411~510)</option>
-              <option value="411-440">Chỉ 411~440 (Form thầy)</option>
-              <option value="411-460">Phần 1 (411~460)</option>
-              <option value="461-510">Phần 2 (461~510)</option>
+            <select id="quizRangeSelect" class="filter-select"></select>
+            <select id="quizCountSelect" class="filter-select">
+              <option value="all">Số câu: Tất cả</option>
+              <option value="20">20 câu / lượt</option>
+              <option value="30">30 câu / lượt</option>
+              <option value="50">50 câu / lượt</option>
             </select>
             <select id="quizModeStyle" class="filter-select">
               <option value="instant">Chế độ: Luyện tập (chấm ngay từng câu)</option>
@@ -157,9 +162,17 @@
   </div>
 
   <!-- DATA FILES (100% LOCAL & OFFLINE) -->
+  <script src="./data/unit02b.js"></script>
+  <script src="./data/unit02b_quiz.js"></script>
+  <script src="./data/unit03.js"></script>
+  <script src="./data/unit03_quiz.js"></script>
+  <script src="./data/unit04_part1.js"></script>
+  <script src="./data/unit04_part2.js"></script>
+  <script src="./data/unit04_quiz.js"></script>
   <script src="./data/unit05_part1.js"></script>
   <script src="./data/unit05_part2.js"></script>
   <script src="./data/unit05_quiz.js"></script>
+  <script src="./data/unit05_quiz_extra.js"></script>
   <script src="./data/registry.js"></script>
   <script src="./app.js"></script>
 </body>
