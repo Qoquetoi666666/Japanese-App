@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#b91c1c" />
+  <title>Japanese App — Học Tiếng Nhật JLPT N3 (100% Offline)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">日</div>
+        <div>
+          <h1 class="brand-title">Japanese App</h1>
+          <div class="brand-sub">
+            <span class="offline-dot" title="Sẵn sàng hoạt động 100% Offline"></span>
+            <span id="offlineStatusText">100% Offline Ready • JLPT N3</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <select id="lessonSelect" class="lesson-select" aria-label="Chọn bài học"></select>
+        <button id="toggleFuriganaBtn" class="icon-btn active" title="Bật/Tắt Hiragana trên chữ Hán">あ Furigana</button>
+        <button id="toggleThemeBtn" class="icon-btn" title="Đổi giao diện Sáng / Tối">🌙</button>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist">
+      <button class="nav-tab active" data-tab="lesson">📘 Bài học & Từ vựng</button>
+      <button class="nav-tab" data-tab="examples">💬 Toàn bộ ví dụ</button>
+      <button class="nav-tab" data-tab="practice">📝 Luyện tập JLPT N3</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: BÀI HỌC & TỪ VỰNG -->
+    <section id="tab-lesson" class="tab-panel active">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Tổng từ vựng</div>
+          <div class="stat-value" id="statTotal">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Đã thuộc</div>
+          <div class="stat-value ok" id="statLearned">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Đánh dấu ôn kỹ</div>
+          <div class="stat-value primary" id="statBookmarked">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Tổng câu ví dụ</div>
+          <div class="stat-value accent" id="statExamples">0</div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <input id="vocabSearch" class="search-input" type="search" placeholder="Tìm theo Kanji, Hiragana, âm Hán Việt, nghĩa tiếng Việt..." />
+          <button id="openFlashcardBtn" class="btn btn-primary">🃏 Học Flashcard</button>
+        </div>
+        <div class="toolbar-row">
+          <select id="rangeFilter" class="filter-select" aria-label="Lọc theo phạm vi từ"></select>
+          <select id="typeFilter" class="filter-select" aria-label="Lọc loại động từ">
+            <option value="all">Loại từ: Tất cả</option>
+            <option value="自">Tự động từ 〈自〉</option>
+            <option value="他">Tha động từ 〈他〉</option>
+            <option value="自/他">Cả hai 〈自/他〉</option>
+          </select>
+          <select id="statusFilter" class="filter-select" aria-label="Lọc trạng thái học">
+            <option value="all">Trạng thái: Tất cả</option>
+            <option value="unlearned">Chưa thuộc</option>
+            <option value="learned">Đã thuộc</option>
+            <option value="bookmarked">Đánh dấu ★</option>
+          </select>
+          <span id="vocabCountHint" style="margin-left:auto; font-size:0.85rem; color:var(--text-muted); font-weight:600;"></span>
+        </div>
+      </div>
+
+      <div id="vocabList" class="vocab-list"></div>
+    </section>
+
+    <!-- TAB 2: TOÀN BỘ VÍ DỤ -->
+    <section id="tab-examples" class="tab-panel">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <input id="exampleSearch" class="search-input" type="search" placeholder="Tìm trong toàn bộ câu ví dụ (tiếng Nhật hoặc tiếng Việt)..." />
+          <select id="exampleRangeFilter" class="filter-select"></select>
+          <button id="toggleViBtn" class="btn btn-secondary">👁️ Ẩn/Hiện nghĩa Việt</button>
+        </div>
+        <div class="toolbar-row" style="font-size:0.84rem; color:var(--text-muted);">
+          <span>Mẹo: Khi ẩn nghĩa tiếng Việt, bấm trực tiếp vào dòng bị mờ để xem đáp án từng câu.</span>
+          <span id="exampleCountHint" style="margin-left:auto; font-weight:700;"></span>
+        </div>
+      </div>
+
+      <div id="examplesList" class="examples-grid"></div>
+    </section>
+
+    <!-- TAB 3: LUYỆN TẬP JLPT N3 -->
+    <section id="tab-practice" class="tab-panel">
+      <div id="quizMenu">
+        <div class="toolbar" style="margin-bottom:18px;">
+          <div class="toolbar-row">
+            <strong>Cấu hình bài luyện tập:</strong>
+            <select id="quizRangeSelect" class="filter-select">
+              <option value="all">Phạm vi: Toàn bộ bài (411~510)</option>
+              <option value="411-440">Chỉ 411~440 (Form thầy)</option>
+              <option value="411-460">Phần 1 (411~460)</option>
+              <option value="461-510">Phần 2 (461~510)</option>
+            </select>
+            <select id="quizModeStyle" class="filter-select">
+              <option value="instant">Chế độ: Luyện tập (chấm ngay từng câu)</option>
+              <option value="exam">Chế độ: Thi thử (làm hết rồi nộp như Form thầy)</option>
+            </select>
+            <select id="quizOrderSelect" class="filter-select">
+              <option value="shuffle">Thứ tự: Trộn ngẫu nhiên</option>
+              <option value="ordered">Thứ tự: Theo thứ tự chuẩn</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="quizModeGrid" class="quiz-menu-grid"></div>
+      </div>
+
+      <div id="quizRunner" class="quiz-runner" style="display:none;"></div>
+    </section>
+  </main>
+
+  <!-- FLASHCARD MODAL -->
+  <div id="flashcardModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="flashcard-modal">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong id="fcCounter">Thẻ 1 / 100</strong>
+        <div style="display:flex; gap:8px;">
+          <button id="fcShuffleBtn" class="mini-btn">🔀 Trộn thẻ</button>
+          <button id="fcCloseBtn" class="mini-btn">✕ Đóng</button>
+        </div>
+      </div>
+
+      <div id="fcStage" class="fc-stage" title="Bấm để lật thẻ"></div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px;">
+        <button id="fcPrevBtn" class="btn btn-secondary">← Trước</button>
+        <div style="display:flex; gap:8px;">
+          <button id="fcSpeakBtn" class="btn btn-secondary">🔊 Nghe</button>
+          <button id="fcMarkLearnedBtn" class="btn btn-accent">✓ Đã thuộc</button>
+        </div>
+        <button id="fcNextBtn" class="btn btn-primary">Tiếp →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DATA FILES (100% LOCAL & OFFLINE) -->
+  <script src="./data/unit05_part1.js"></script>
+  <script src="./data/unit05_part2.js"></script>
+  <script src="./data/unit05_quiz.js"></script>
+  <script src="./data/registry.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
