@@ -286,23 +286,76 @@
       return;
     }
 
+    function renderKanjiSections(w) {
+      const renderRows = (list) =>
+        list && list.length
+          ? `<div class="kanji-word-list">${list
+              .map(
+                (item) => `
+              <div class="kanji-word-row">
+                <div>
+                  <span class="kanji-word-main">${item.word}</span>
+                  <span class="kanji-word-read">(${item.reading})</span>
+                  <span class="kanji-word-vi">— ${item.meaning}</span>
+                </div>
+                <button class="mini-btn speak-word-btn" data-word="${encodeURIComponent(item.reading)}" title="Phát âm">🔊</button>
+              </div>`
+              )
+              .join("")}</div>`
+          : `<div style="font-size:0.84rem; color:var(--text-muted); font-style:italic;">Không có trong bài</div>`;
+
+      const excBlock =
+        w.exceptions && w.exceptions.length
+          ? `<div class="kanji-block kanji-block-exc">
+              <div class="kanji-block-header" style="color:var(--err);">
+                <span>⚠️ NGOẠI LỆ (Không theo On / Kun chuẩn)</span>
+              </div>
+              ${renderRows(w.exceptions)}
+            </div>`
+          : "";
+
+      return `
+        <div class="kanji-sections">
+          <div class="kanji-block kanji-block-on">
+            <div class="kanji-block-header" style="color:var(--ji-text);">
+              <span>🔵 Âm ON (音読み)</span>
+              <span class="kanji-reading-pill">${w.onReading || "—"}</span>
+            </div>
+            ${renderRows(w.onWords)}
+          </div>
+          <div class="kanji-block kanji-block-kun">
+            <div class="kanji-block-header" style="color:var(--ta-text);">
+              <span>🟠 Âm KUN (訓読み)</span>
+              <span class="kanji-reading-pill">${w.kunReading || "—"}</span>
+            </div>
+            ${renderRows(w.kunWords)}
+          </div>
+          ${excBlock}
+        </div>
+      `;
+    }
+
     vocabList.innerHTML = items
       .map((w) => {
         const isLearned = !!state.learned[getWordKey(w.id)];
         const isStar = !!state.bookmarked[getWordKey(w.id)];
-        const exHTML = (w.examples || [])
-          .map(
-            (ex, idx) => `
-            <div class="example-item">
-              <div>
-                <div class="example-jp">${renderRuby(ex.jp)}</div>
-                <div class="example-vi">${ex.vi}</div>
-              </div>
-              <button class="mini-btn speak-ex-btn" data-text="${encodeURIComponent(ex.jp)}" title="Đọc câu ví dụ">🔊</button>
-            </div>
-          `
-          )
-          .join("");
+        const isStructuredKanji = w.type === "漢字" && ("onWords" in w || "kunWords" in w);
+
+        const exHTML = isStructuredKanji
+          ? ""
+          : (w.examples || [])
+              .map(
+                (ex) => `
+                <div class="example-item">
+                  <div>
+                    <div class="example-jp">${renderRuby(ex.jp)}</div>
+                    <div class="example-vi">${ex.vi}</div>
+                  </div>
+                  <button class="mini-btn speak-ex-btn" data-text="${encodeURIComponent(ex.jp)}" title="Đọc câu ví dụ">🔊</button>
+                </div>
+              `
+              )
+              .join("");
 
         return `
           <article class="vocab-card ${isLearned ? "learned" : ""} ${isStar ? "bookmarked" : ""}" data-id="${w.id}">
@@ -310,7 +363,7 @@
               <div class="vocab-head-left">
                 <span class="vocab-num">#${w.id}</span>
                 <span class="vocab-kanji">${w.kanji}</span>
-                <span class="vocab-kana">${w.kana}</span>
+                ${isStructuredKanji ? `<span class="badge badge-han">${w.hanViet}</span>` : `<span class="vocab-kana">${w.kana}</span>`}
                 ${w.particle ? `<span class="badge badge-particle">${w.particle}</span>` : ""}
                 ${typeBadgeHTML(w.type)}
               </div>
@@ -325,9 +378,9 @@
               <div class="hanviet-box">
                 <strong>${w.type === "文法" ? w.hanViet : `Chữ Hán (${w.hanViet})`}:</strong> ${w.kanjiDetail}
               </div>
-              <div class="vocab-meaning">${w.meaning}</div>
+              ${isStructuredKanji ? renderKanjiSections(w) : `<div class="vocab-meaning">${w.meaning}</div>`}
               ${w.notes ? `<div class="vocab-notes">📌 ${w.notes}</div>` : ""}
-              <div class="vocab-examples">${exHTML}</div>
+              ${exHTML ? `<div class="vocab-examples">${exHTML}</div>` : ""}
             </div>
           </article>
         `;
@@ -396,23 +449,39 @@
         <div style="color:var(--text-muted); font-size:0.88rem; margin-top:12px;">Bấm vào thẻ để xem cách đọc, chữ Hán, nghĩa & ví dụ</div>
       `;
     } else {
-      const firstEx = w.examples && w.examples[0];
-      fcStage.innerHTML = `
-        <div class="fc-big-kana">${w.kana}</div>
-        <div class="fc-big-kanji" style="font-size:2rem;">${w.kanji}</div>
-        <div class="hanviet-box" style="margin:8px 0; width:100%; text-align:left;">
-          <strong>${w.hanViet}:</strong> ${w.kanjiDetail}
-        </div>
-        <div style="font-weight:700; font-size:1.05rem; margin:4px 0;">${w.meaning}</div>
-        ${
-          firstEx
-            ? `<div style="margin-top:10px; padding-top:10px; border-top:1px dashed var(--border); width:100%; text-align:left;">
-                <div class="example-jp">${renderRuby(firstEx.jp)}</div>
-                <div class="example-vi">${firstEx.vi}</div>
-              </div>`
-            : ""
-        }
-      `;
+      const isStructuredKanji = w.type === "漢字" && ("onWords" in w || "kunWords" in w);
+      if (isStructuredKanji) {
+        const fmt = (arr) => (arr && arr.length ? arr.map((x) => `${x.word} (${x.reading}): ${x.meaning}`).join(" • ") : "—");
+        fcStage.innerHTML = `
+          <div class="fc-big-kanji" style="font-size:2.4rem;">${w.kanji}</div>
+          <div class="hanviet-box" style="margin:6px 0; width:100%; text-align:left;">
+            <strong>${w.hanViet}:</strong> ${w.kanjiDetail}
+          </div>
+          <div style="width:100%; text-align:left; font-size:0.9rem; display:flex; flex-direction:column; gap:6px; margin-top:6px;">
+            <div><strong style="color:var(--ji-text);">🔵 ON (${w.onReading || "—"}):</strong> ${fmt(w.onWords)}</div>
+            <div><strong style="color:var(--ta-text);">🟠 KUN (${w.kunReading || "—"}):</strong> ${fmt(w.kunWords)}</div>
+            ${w.exceptions && w.exceptions.length ? `<div style="color:var(--err);"><strong>⚠️ NGOẠI LỆ:</strong> ${fmt(w.exceptions)}</div>` : ""}
+          </div>
+        `;
+      } else {
+        const firstEx = w.examples && w.examples[0];
+        fcStage.innerHTML = `
+          <div class="fc-big-kana">${w.kana}</div>
+          <div class="fc-big-kanji" style="font-size:2rem;">${w.kanji}</div>
+          <div class="hanviet-box" style="margin:8px 0; width:100%; text-align:left;">
+            <strong>${w.hanViet}:</strong> ${w.kanjiDetail}
+          </div>
+          <div style="font-weight:700; font-size:1.05rem; margin:4px 0;">${w.meaning}</div>
+          ${
+            firstEx
+              ? `<div style="margin-top:10px; padding-top:10px; border-top:1px dashed var(--border); width:100%; text-align:left;">
+                  <div class="example-jp">${renderRuby(firstEx.jp)}</div>
+                  <div class="example-vi">${firstEx.vi}</div>
+                </div>`
+              : ""
+          }
+        `;
+      }
     }
   }
 
@@ -657,6 +726,34 @@
           tag: MONDAI_META.g4.code,
           title: `${MONDAI_META.g4.title} (${filterQuizPool("g4").length} câu)`,
           desc: "Phân biệt các cặp mẫu ngữ pháp dễ nhầm (～ことにしている vs ～ことになっている, ～おかげで vs ～せいで...)."
+        },
+        {
+          id: "wrong",
+          tag: "ÔN TẬP THÔNG MINH (OFFLINE)",
+          title: `Làm lại các câu từng sai (${wrongCount} câu)`,
+          desc: "Tự động lưu lại các câu bạn làm sai để tập trung ôn đến khi làm đúng 100%."
+        }
+      );
+    } else if (lesson.isKanji) {
+      modes.push(
+        {
+          id: "mixed",
+          featured: true,
+          tag: "⭐ CHUẨN FORM THI JLPT N3 KANJI (文字)",
+          title: `Đề tổng hợp JLPT N3 Kanji (${filterQuizPool("mixed").length} câu)`,
+          desc: "Trộn đủ 2 dạng thi chính thức của JLPT N3 Kanji: 問題1 (漢字読み — Cách đọc Kanji) & 問題2 (表記 — Chọn chữ Hán đúng) phủ 100% 250 chữ."
+        },
+        {
+          id: "m1",
+          tag: MONDAI_META.m1.code,
+          title: `${MONDAI_META.m1.title} (${filterQuizPool("m1").length} câu)`,
+          desc: "Đọc đúng âm On / âm Kun / âm ngoại lệ của các từ ghép Kanji N3 (dạng thi 問題1 JLPT N3)."
+        },
+        {
+          id: "m2",
+          tag: MONDAI_META.m2.code,
+          title: `${MONDAI_META.m2.title} (${filterQuizPool("m2").length} câu)`,
+          desc: "Chọn chính xác Hán tự tương ứng với từ Hiragana (dạng thi 問題2 JLPT N3)."
         },
         {
           id: "wrong",

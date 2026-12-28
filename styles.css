@@ -862,6 +862,95 @@ u {
   border-radius: var(--radius);
 }
 
+/* Kanji On / Kun / Exception structured layout */
+.kanji-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.kanji-block {
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.kanji-block-on {
+  border-left: 4px solid var(--ji-text);
+}
+
+.kanji-block-kun {
+  border-left: 4px solid var(--ta-text);
+}
+
+.kanji-block-exc {
+  grid-column: 1 / -1;
+  border-left: 4px solid var(--err);
+  background: var(--err-bg);
+}
+
+.kanji-block-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.kanji-reading-pill {
+  font-family: var(--font-jp);
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.kanji-word-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kanji-word-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.92rem;
+}
+
+.kanji-word-main {
+  font-family: var(--font-jp);
+  font-weight: 800;
+  font-size: 1.02rem;
+  color: var(--text);
+}
+
+.kanji-word-read {
+  font-family: var(--font-jp);
+  font-size: 0.85rem;
+  color: var(--primary);
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+.kanji-word-vi {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-left: 6px;
+}
+
 @media (max-width: 640px) {
   .vocab-kanji { font-size: 1.32rem; }
   .q-prompt { font-size: 1.1rem; }

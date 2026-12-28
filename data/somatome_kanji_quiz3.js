@@ -1,10 +1,9 @@
-// Ngân hàng đề luyện tập JLPT N3 - Nihongo So-matome Kanji Phần 3 (ID 176 ~ 250)
-// Bao gồm 98 câu hỏi chuẩn 5 dạng Mondai JLPT N3 phủ kín 75/75 chữ Hán (wordId: 176..250)
-// mondai: 'm1' (漢字読み: 36), 'm2' (表記: 32), 'm3' (文脈規定: 16), 'm4' (言い換え類義: 7), 'm5' (用法: 7)
+// Ngân hàng đề luyện tập JLPT N3 - Nihongo Soumatome N3 Kanji Phần 3 (Kanji 176 ~ 250)
+// 98 câu hỏi chuẩn form thi Kanji JLPT N3 chính thức: 問題1 (漢字読み: 51 câu) & 問題2 (表記: 47 câu)
 
 window.SOMATOME_KANJI_QUIZ3 = [
   // =========================================================================
-  // MONDAI 1: 漢字読み (36 câu) — KHÔNG ghi furigana trên từ gạch chân
+  // MONDAI 1: 漢字読み (Cách đọc Kanji) [51 câu]
   // =========================================================================
   {
     id: "sk3-001",
@@ -330,9 +329,143 @@ window.SOMATOME_KANJI_QUIZ3 = [
     answer: 0,
     explanation: "往復 (khứ hồi, đi và về) đọc là おうふく."
   },
-
+  {
+    id: "sk3-069",
+    mondai: "m1",
+    wordId: 243,
+    prompt: "日本[にほん]で<u>最も</u>高[たか]い山[やま]は富士山[ふじさん]です。",
+    options: ["もっとも", "さいも", "もっと", "さきも"],
+    answer: 0,
+    explanation: "最も (もっとも - TỐI): nhất, hơn hết."
+  },
+  {
+    id: "sk3-071",
+    mondai: "m1",
+    wordId: 245,
+    prompt: "サッカーの代表[だいひょう]<u>選手</u>に選[えら]ばれた。",
+    options: ["せんしゅ", "せんて", "ぜんしゅ", "えらしゅ"],
+    answer: 0,
+    explanation: "選手 (せんしゅ - TUYỂN THỦ): tuyển thủ, vận động viên."
+  },
+  {
+    id: "sk3-073",
+    mondai: "m1",
+    wordId: 247,
+    prompt: "本人[ほんにん]に<u>直接</u>話[はな]して確認[かくにん]した。",
+    options: ["じきせつ", "ちょくせつ", "ちょくぜつ", "なおせつ"],
+    answer: 1,
+    explanation: "直接 (ちょくせつ - TRỰC TIẾP): trực tiếp."
+  },
+  {
+    id: "sk3-075",
+    mondai: "m1",
+    wordId: 250,
+    prompt: "大学[だいがく]の近[ちか]くで<u>下宿</u>している。",
+    options: ["したやど", "げしゅく", "かしゅく", "けしゅく"],
+    answer: 1,
+    explanation: "下宿 (げしゅく - HẠ TÚC): nhà trọ, ở trọ."
+  },
+  {
+    id: "sk3-077",
+    mondai: "m1",
+    wordId: 189,
+    prompt: "今週[こんしゅう]は忙[いそが]しくて毎日[まいにち]<u>残業</u>している。",
+    options: ["さんぎょう", "ざんぎょう", "のこりぎょう", "ざんきょう"],
+    answer: 1,
+    explanation: "残業 (ざんぎょう - TÀN NGHIỆP): làm thêm giờ, tăng ca."
+  },
+  {
+    id: "sk3-079",
+    mondai: "m1",
+    wordId: 205,
+    prompt: "三千円[さんぜんえん]以上[いじょう]買[か]うと<u>配送料</u>が無料[むりょう]になる。",
+    options: ["はいそうりょう", "ばいそうりょう", "くばそうりょう", "はいぞうりょう"],
+    answer: 0,
+    explanation: "配送料 (はいそうりょう - PHỐI TỐNG LIỆU): phí vận chuyển."
+  },
+  {
+    id: "sk3-081",
+    mondai: "m1",
+    wordId: 215,
+    prompt: "試験[しけん]の前[まえ]に<u>参考書</u>を買[か]って勉強[べんきょう]した。",
+    options: ["さんこうしょ", "さんごうしょ", "さんきょうしょ", "ざんこうしょ"],
+    answer: 0,
+    explanation: "参考書 (さんこうしょ - THAM KHẢO THƯ): sách tham khảo."
+  },
+  {
+    id: "sk3-083",
+    mondai: "m1",
+    wordId: 230,
+    prompt: "夏[なつ]にスポーツをしてたくさん<u>汗</u>をかいた。",
+    options: ["なみだ", "あせ", "あぶら", "しる"],
+    answer: 1,
+    explanation: "汗 (あせ - HÃN): mồ hôi."
+  },
+  {
+    id: "sk3-085",
+    mondai: "m1",
+    wordId: 180,
+    prompt: "図書館[としょかん]はだれでも無料[むりょう]で<u>利用</u>できます。",
+    options: ["りよう", "りゆう", "りょう", "きよう"],
+    answer: 0,
+    explanation: "利用 (りよう - LỢI DỤNG): sử dụng, tận dụng."
+  },
+  {
+    id: "sk3-087",
+    mondai: "m1",
+    wordId: 207,
+    prompt: "試合[しあい]に負[ま]けてとても<u>失望</u>した。",
+    options: ["しつもう", "しつぼう", "しっぽう", "しつぼ"],
+    answer: 1,
+    explanation: "失望 (しつぼう - THẤT VỌNG): thất vọng."
+  },
+  {
+    id: "sk3-089",
+    mondai: "m1",
+    wordId: 228,
+    prompt: "寝坊[ねぼう]して学校[がっこう]に<u>遅刻</u>してしまった。",
+    options: ["ちこく", "おそく", "じこく", "ちごく"],
+    answer: 0,
+    explanation: "遅刻 (ちこく - TRÌ KHẮC): đi muộn, trễ giờ."
+  },
+  {
+    id: "sk3-091",
+    mondai: "m1",
+    wordId: 244,
+    prompt: "空欄[くうらん]に<u>適当</u>な言葉[ことば]を入[い]れてください。",
+    options: ["てきとう", "てきどう", "できとう", "ていとう"],
+    answer: 0,
+    explanation: "適当 (てきとう - THÍCH ĐƯƠNG): thích hợp, phù hợp."
+  },
+  {
+    id: "sk3-093",
+    mondai: "m1",
+    wordId: 194,
+    prompt: "インターネットで<u>格安</u>の航空券[こうくうけん]を見[み]つけた。",
+    options: ["かくあん", "かくやす", "がくやす", "かっやす"],
+    answer: 1,
+    explanation: "格安 (かくやす - CÁCH AN): giá siêu rẻ, giá hời."
+  },
+  {
+    id: "sk3-095",
+    mondai: "m1",
+    wordId: 213,
+    prompt: "銀行[ぎんこう]に毎月[まいつき]少[すこ]しずつ<u>預金</u>している。",
+    options: ["あずきん", "よきん", "よぎん", "ゆうきん"],
+    answer: 1,
+    explanation: "預金 (よきん - DỰ KIM): tiền gửi tiết kiệm."
+  },
+  {
+    id: "sk3-097",
+    mondai: "m1",
+    wordId: 234,
+    prompt: "今日[きょう]は体[からだ]の<u>調子</u>があまりよくない。",
+    options: ["ちょうし", "じょうし", "ちょうす", "しらべし"],
+    answer: 0,
+    explanation: "調子 (ちょうし - ĐIỀU TỬ): tình trạng, thể trạng."
+  },
   // =========================================================================
-  // MONDAI 2: 表記 (32 câu) — Hiragana nằm trong <u>（...）</u>
+  // MONDAI 2: 表記 (Chọn chữ Hán đúng) [47 câu]
   // =========================================================================
   {
     id: "sk3-037",
@@ -622,321 +755,139 @@ window.SOMATOME_KANJI_QUIZ3 = [
     answer: 1,
     explanation: "練習 (れんしゅう): luyện tập."
   },
-
-  // =========================================================================
-  // MONDAI 3: 文脈規定 (16 câu) — Phủ các ID còn lại (243-247, 249-250) + ôn tập
-  // =========================================================================
-  {
-    id: "sk3-069",
-    mondai: "m3",
-    wordId: 243,
-    prompt: "次[つぎ]の四[よっ]つの中[なか]から（　　　）適当[てきとう]なものを一[ひと]つ選[えら]びなさい。",
-    options: ["最近[さいきん]", "最初[さいしょ]", "最後[さいご]", "最[もっと]も"],
-    answer: 3,
-    explanation: "最も適当なもの (cái thích hợp nhất). 最も là phó từ mang nghĩa 'nhất'."
-  },
   {
     id: "sk3-070",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 244,
-    prompt: "このホテルは部屋[へや]が広[ひろ]くて静[しず]かで、とても（　　　）でした。",
-    options: ["適当[てきとう]", "快適[かいてき]", "困難[こんなん]", "残念[ざんねん]"],
+    prompt: "新[あたら]しいホテルはとても<u>（かいてき）</u>だった。",
+    options: ["快敵", "快適", "開適", "改適"],
     answer: 1,
-    explanation: "快適(な) (thoải mái, dễ chịu). Dịch: Khách sạn này phòng rộng và yên tĩnh, rất thoải mái."
-  },
-  {
-    id: "sk3-071",
-    mondai: "m3",
-    wordId: 245,
-    prompt: "今度[こんど]の日曜日[にちようび]は市長[しちょう]の（　　　）があるので投票[とうひょう]に行[い]く。",
-    options: ["選手[せんしゅ]", "選挙[せんきょ]", "選択[せんたく]", "専門[せんもん]"],
-    answer: 1,
-    explanation: "選挙 (bầu cử). Dịch: Chủ nhật tới có cuộc bầu cử thị trưởng nên tôi sẽ đi bỏ phiếu."
+    explanation: "快適 (かいてき - KHOÁI THÍCH): thoải mái, dễ chịu."
   },
   {
     id: "sk3-072",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 246,
-    prompt: "テストの（　　　）を赤[あか]いペンで直[なお]しました。",
-    options: ["間違[まちが]い", "違[ちが]う", "答[こた]え", "質問[しつもん]"],
-    answer: 0,
-    explanation: "間違いを直す (sửa lỗi sai)."
-  },
-  {
-    id: "sk3-073",
-    mondai: "m3",
-    wordId: 247,
-    prompt: "電話[でんわ]ではなく、（　　　）会[あ]って話[はな]したいことがあります。",
-    options: ["直線[ちょくせん]", "直前[ちょくぜん]", "直接[ちょくせつ]", "直角[ちょっかく]"],
-    answer: 2,
-    explanation: "直接会って話す (gặp trực tiếp để nói chuyện)."
+    prompt: "テストで漢字[かんじ]を二[ふた]つ<u>（まちがえた）</u>。",
+    options: ["間遠えた", "間違えた", "間達えた", "間通えた"],
+    answer: 1,
+    explanation: "間違える (まちがえる - GIAN VI): làm sai, nhầm."
   },
   {
     id: "sk3-074",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 249,
-    prompt: "先月[せんげつ]、五年間[ごねんかん]勤[つと]めた会社[かいしゃ]を（　　　）。",
-    options: ["辞[や]めた", "止[と]めた", "終[お]わった", "休[やす]んだ"],
-    answer: 0,
-    explanation: "会社を辞める (nghỉ việc, từ chức ở công ty)."
-  },
-  {
-    id: "sk3-075",
-    mondai: "m3",
-    wordId: 250,
-    prompt: "大学[だいがく]に入[はい]ってから、駅[えき]の近[ちか]くで（　　　）を始[はじ]めた。",
-    options: ["宿題[しゅくだい]", "下宿[げしゅく]", "宿泊[しゅくはく]", "旅館[りょかん]"],
-    answer: 1,
-    explanation: "下宿 (ở trọ, nhà trọ sinh viên)."
+    prompt: "わからない言葉[ことば]を<u>（じしょ）</u>で調[しら]べた。",
+    options: ["字書", "時書", "辞書", "自書"],
+    answer: 2,
+    explanation: "辞書 (じしょ - TỪ THƯ): từ điển."
   },
   {
     id: "sk3-076",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 181,
-    prompt: "このクラスでは女性[じょせい]の（　　　）が男性[だんせい]より高[たか]い。",
-    options: ["割引[わりびき]", "割合[わりあい]", "値段[ねだん]", "金額[きんがく]"],
+    prompt: "学生証[がくせいしょう]を見[み]せると<u>（わりびき）</u>になる。",
+    options: ["割切", "割引", "別引", "判引"],
     answer: 1,
-    explanation: "割合が高い (tỷ lệ cao). Dịch: Trong lớp này tỷ lệ nữ cao hơn nam."
-  },
-  {
-    id: "sk3-077",
-    mondai: "m3",
-    wordId: 189,
-    prompt: "まだ時間[じかん]が十分[じゅっぷん]ぐらい（　　　）から、ゆっくり見直[みなお]そう。",
-    options: ["残[のこ]す", "残[のこ]っている", "届[とど]いている", "移[うつ]っている"],
-    answer: 1,
-    explanation: "時間が残っている (vẫn còn thừa thời gian). 残る là tự động từ đi với trợ từ が."
+    explanation: "割引 (わりびき - CÁT DẪN): giảm giá, chiết khấu."
   },
   {
     id: "sk3-078",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 192,
-    prompt: "この値段[ねだん]は（　　　）価格[かかく]なので、別[べつ]に税金[ぜいきん]を払[はら]わなくていい。",
-    options: ["税込[ぜいこみ]", "振込[ふりこみ]", "申込[もうしこみ]", "引換[ひきかえ]"],
+    prompt: "銀行[ぎんこう]の口座[こうざ]にお金[かね]を<u>（ふりこんだ）</u>。",
+    options: ["振り込んだ", "振り混んだ", "振り入んだ", "振り止んだ"],
     answer: 0,
-    explanation: "税込価格 (giá đã bao gồm thuế)."
-  },
-  {
-    id: "sk3-079",
-    mondai: "m3",
-    wordId: 205,
-    prompt: "先生[せんせい]がクラスのみんなにテスト用紙[ようし]を（　　　）。",
-    options: ["届[とど]いた", "配[くば]った", "預[あず]けた", "選[えら]んだ"],
-    answer: 1,
-    explanation: "用紙を配る (phát giấy thi cho mọi người)."
+    explanation: "振り込む (ふりこむ - CHẤN NHẬP): chuyển khoản."
   },
   {
     id: "sk3-080",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 209,
-    prompt: "クレジットカードがないので、支払[しはら]いは（　　　）にしました。",
-    options: ["乗[の]り換[か]え", "交換[こうかん]", "代金[だいきん]引換[ひきかえ]", "不在[ふざい]通知[つうち]"],
-    answer: 2,
-    explanation: "代金引換 (= 代引き: thanh toán tiền mặt khi nhận hàng / COD)."
-  },
-  {
-    id: "sk3-081",
-    mondai: "m3",
-    wordId: 215,
-    prompt: "日本語[にほんご]の試験[しけん]のために、本屋[ほんや]で（　　　）を買[か]った。",
-    options: ["参考書[さんこうしょ]", "申込書[もうしこみしょ]", "辞書[じしょ]", "記事[きじ]"],
-    answer: 0,
-    explanation: "参考書 (sách tham khảo)."
+    prompt: "新宿[しんじゅく]駅[えき]で電車[でんしゃ]の<u>（のりかえ）</u>をする。",
+    options: ["乗り替え", "乗り換え", "乗り変え", "乗り代え"],
+    answer: 1,
+    explanation: "乗り換え (のりかえ - THỪA HOÁN): chuyển tàu, đổi xe."
   },
   {
     id: "sk3-082",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 225,
-    prompt: "私[わたし]は人前[ひとまえ]で話[はな]すのが（　　　）です。",
-    options: ["苦[にが]い", "苦[くる]しい", "苦手[にがて]", "苦労[くろう]"],
-    answer: 2,
-    explanation: "苦手(な) (kém, ngại, không giỏi việc gì)."
-  },
-  {
-    id: "sk3-083",
-    mondai: "m3",
-    wordId: 230,
-    prompt: "夏[なつ]に外[そと]でスポーツをすると、すぐ（　　　）をかく。",
-    options: ["涙[なみだ]", "汗[あせ]", "息[いき]", "声[こえ]"],
+    prompt: "人[ひと]の前[まえ]で話[はな]すのが<u>（にがて）</u>です。",
+    options: ["若手", "苦手", "草手", "悪手"],
     answer: 1,
-    explanation: "汗をかく (đổ mồ hôi) là cụm từ cố định."
+    explanation: "苦手 (にがて - KHỔ THỦ): kém, không giỏi."
   },
   {
     id: "sk3-084",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 241,
-    prompt: "天気[てんき]は（　　　）していたよりずっと良[よ]かった。",
-    options: ["感想[かんそう]", "予想[よそう]", "希望[きぼう]", "調査[ちょうさ]"],
+    prompt: "映画[えいが]を見[み]た後[あと]で<u>（かんそう）</u>を書[か]いた。",
+    options: ["感相", "感想", "観想", "感像"],
     answer: 1,
-    explanation: "予想していたより (hơn so với dự đoán)."
-  },
-
-  // =========================================================================
-  // MONDAI 4: 言い換え類義 (7 câu)
-  // =========================================================================
-  {
-    id: "sk3-085",
-    mondai: "m4",
-    wordId: 180,
-    prompt: "図書館[としょかん]のパソコンを<u>利用[りよう]した</u>。",
-    options: ["使[つか]った", "買[か]った", "直[なお]した", "運[はこ]んだ"],
-    answer: 0,
-    explanation: "利用する (sử dụng, tận dụng) ≈ 使う (dùng)."
+    explanation: "感想 (かんそう - CẢM TƯỞNG): cảm tưởng, cảm nhận."
   },
   {
     id: "sk3-086",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 197,
-    prompt: "分[わ]かりやすい<u>例[れい]</u>を教[おし]えてください。",
-    options: ["理由[りゆう]", "サンプル", "結果[けっか]", "予定[よてい]"],
+    prompt: "スポーツ、<u>（たとえば）</u>テニスや水泳[すいえい]が好[す]きです。",
+    options: ["列えば", "例えば", "倒えば", "則えば"],
     answer: 1,
-    explanation: "例 (ví dụ, mẫu) ≈ サンプル (mẫu, ví dụ minh họa)."
-  },
-  {
-    id: "sk3-087",
-    mondai: "m4",
-    wordId: 207,
-    prompt: "テストの結果[けっか]が悪[わる]くて<u>失望[しつぼう]した</u>。",
-    options: ["がっかりした", "びっくりした", "ほっとした", "うっかりした"],
-    answer: 0,
-    explanation: "失望する (thất vọng) ≈ がっかりする (chán nản, thất vọng)."
+    explanation: "例えば (たとえば - LỆ): ví dụ như, chẳng hạn như."
   },
   {
     id: "sk3-088",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 216,
-    prompt: "最近[さいきん]、料理[りょうり]がずいぶん<u>上達[じょうたつ]した</u>ね。",
-    options: ["早[はや]くなった", "上手[じょうず]になった", "簡単[かんたん]になった", "面白[おもしろ]くなった"],
+    prompt: "毎日[まいにち]練習[れんしゅう]して日本語[にほんご]が<u>（じょうたつ）</u>した。",
+    options: ["上立", "上達", "上建", "上遠"],
     answer: 1,
-    explanation: "上達する (tiến bộ, giỏi lên) ≈ 上手になる."
-  },
-  {
-    id: "sk3-089",
-    mondai: "m4",
-    wordId: 228,
-    prompt: "バスが<u>遅[おく]れて</u>、約束[やくそく]に間[ま]に合[あ]わなかった。",
-    options: ["時間[じかん]どおりに来[こ]なくて", "満員[まんいん]で乗[の]れなくて", "道[みち]を間違[まちが]えて", "急[きゅう]に止[と]まって"],
-    answer: 0,
-    explanation: "遅れる (bị trễ) ≈ 時間どおりに来ない (không đến đúng giờ)."
+    explanation: "上達 (じょうたつ - THƯỢNG ĐẠT): tiến bộ, giỏi lên."
   },
   {
     id: "sk3-090",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 237,
-    prompt: "この計画[けいかく]を実現[じつげん]するのは<u>困難[こんなん]だ</u>。",
-    options: ["簡単[かんたん]だ", "難[むずか]しい", "危険[きけん]だ", "残念[ざんねん]だ"],
+    prompt: "この問題[もんだい]を解決[かいけつ]するのは<u>（こんなん）</u>だ。",
+    options: ["因難", "困難", "困嘆", "混難"],
     answer: 1,
-    explanation: "困難だ (khó khăn, gian nan) ≈ 難しい (khó)."
+    explanation: "困難 (こんなん - KHỐN NAN): khó khăn."
   },
-  {
-    id: "sk3-091",
-    mondai: "m4",
-    wordId: 244,
-    prompt: "かっこに<u>適当[てきとう]な</u>言葉[ことば]を入[い]れなさい。",
-    options: ["一番[いちばん]長[なが]い", "ぴったり合[あ]う", "とても難[むずか]しい", "好[す]きな"],
-    answer: 1,
-    explanation: "適当な (thích hợp, phù hợp) ≈ ぴったり合う (vừa khít, phù hợp)."
-  },
-
-  // =========================================================================
-  // MONDAI 5: 用法 (7 câu)
-  // =========================================================================
   {
     id: "sk3-092",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 185,
-    prompt: "支店[してん]",
-    options: [
-      "この銀行[ぎんこう]の支店[してん]は駅[えき]の前[まえ]にあります。",
-      "毎日[まいにち]、支店[してん]でご飯[はん]を作[つく]っています。",
-      "テストの支店[してん]は百点[ひゃくてん]でした。",
-      "友達[ともだち]の支店[してん]を聞[き]いて安心[あんしん]した。"
-    ],
-    answer: 0,
-    explanation: "支店 (chi nhánh cửa hàng/ngân hàng). Câu 1 dùng đúng: 'Chi nhánh của ngân hàng này ở trước ga'."
-  },
-  {
-    id: "sk3-093",
-    mondai: "m5",
-    wordId: 194,
-    prompt: "格安[かくやす]",
-    options: [
-      "今日[きょう]は格安[かくやす]なので、公園[こうえん]を散歩[さんぽ]した。",
-      "インターネットで格安[かくやす]の航空券[こうくうけん]を見[み]つけた。",
-      "彼[かれ]はとても格安[かくやす]な性格[せいかく]の人[ひと]です。",
-      "テストが格安[かくやす]だったので、すぐ終[お]わった。"
-    ],
+    prompt: "大阪[おおさか]に新[あたら]しい<u>（してん）</u>がオープンした。",
+    options: ["市店", "支店", "私店", "紙店"],
     answer: 1,
-    explanation: "格安 (giá siêu rẻ, giá hời): chỉ dùng cho giá cả hàng hóa, vé, dịch vụ (格安の航空券)."
+    explanation: "支店 (してん - CHI ĐIẾM): chi nhánh cửa hàng."
   },
   {
     id: "sk3-094",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 203,
-    prompt: "届[とど]ける",
-    options: [
-      "母[はは]から小包[こづつみ]が届[とど]けた。",
-      "忘[わす]れ物[もの]を友達[ともだち]の家[いえ]まで届[とど]けた。",
-      "電車[でんしゃ]が駅[えき]に届[とど]けました。",
-      "声[こえ]が遠[とお]くまで届[とど]けた。"
-    ],
+    prompt: "国[くに]の家族[かぞく]から荷物[にもつ]が<u>（とどいた）</u>。",
+    options: ["居いた", "届いた", "渡いた", "配いた"],
     answer: 1,
-    explanation: "届ける〈他〉(mang giao tận nơi, gửi tới). Câu 1, 4 phải dùng tự động từ 届く; câu 3 dùng 着く."
-  },
-  {
-    id: "sk3-095",
-    mondai: "m5",
-    wordId: 213,
-    prompt: "預[あず]ける",
-    options: [
-      "ホテルのフロントにスーツケースを預[あず]けた。",
-      "友達[ともだち]に宿題[しゅくだい]の答[こた]えを預[あず]けた。",
-      "毎日[まいにち]テレビに時間[じかん]を預[あず]けている。",
-      "図書館[としょかん]から本[ほん]を三冊[さんさつ]預[あず]けた。"
-    ],
-    answer: 0,
-    explanation: "預ける (gửi gắm, ký gửi đồ đạc/tiền bạc/trẻ em). Câu 1: gửi vali ở quầy lễ tân khách sạn."
+    explanation: "届く (とどく - GIỚI): được gửi tới, đến nơi."
   },
   {
     id: "sk3-096",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 229,
-    prompt: "失礼[しつれい]",
-    options: [
-      "お先[さき]に失礼[しつれい]します。",
-      "この料理[りょうり]は少[すこ]し失礼[しつれい]な味[あじ]がする。",
-      "財布[さいふ]を電車[でんしゃ]に失礼[しつれい]してしまった。",
-      "天気[てんき]が失礼[しつれい]なので傘[かさ]を持[も]って行[い]こう。"
-    ],
-    answer: 0,
-    explanation: "お先に失礼します (tôi xin phép về trước): cách dùng chuẩn và rất thông dụng của 失礼."
-  },
-  {
-    id: "sk3-097",
-    mondai: "m5",
-    wordId: 234,
-    prompt: "調子[ちょうし]",
-    options: [
-      "最近[さいきん]、体[からだ]の調子[ちょうし]があまりよくない。",
-      "スーパーで新[あたら]しい調子[ちょうし]を買[か]った。",
-      "先生[せんせい]に漢字[かんじ]の調子[ちょうし]を聞[き]いた。",
-      "駅[えき]までの調子[ちょうし]を地図[ちず]で調[しら]べた。"
-    ],
-    answer: 0,
-    explanation: "調子 (tình trạng cơ thể/máy móc): 体の調子がよくない (tình trạng sức khỏe không tốt)."
+    prompt: "料理[りょうり]に<u>（しっぱい）</u>して焦[こ]がしてしまった。",
+    options: ["夫敗", "失敗", "矢敗", "先敗"],
+    answer: 1,
+    explanation: "失敗 (しっぱい - THẤT BẠI): thất bại, sai sót."
   },
   {
     id: "sk3-098",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 247,
-    prompt: "直[なお]る",
-    options: [
-      "壊[こわ]れていた時計[とけい]がようやく直[なお]った。",
-      "作文[さくぶん]の間違[まちが]いを赤[あか]いペンで直[なお]った。",
-      "自転車[じてんしゃ]を自分[じぶん]で直[なお]りました。",
-      "テストの点数[てんすう]を直[なお]ってほしい。"
-    ],
-    answer: 0,
-    explanation: "直る〈自〉(được sửa xong, khỏi). Câu 2, 3, 4 có tân ngữ ヲ nên phải dùng tha động từ 直す."
+    prompt: "壊[こわ]れた時計[とけい]を店[みせ]で<u>（なおして）</u>もらった。",
+    options: ["治して", "直して", "真して", "置して"],
+    answer: 1,
+    explanation: "直す (なおす - TRỰC): sửa chữa, chỉnh sửa."
   }
 ];

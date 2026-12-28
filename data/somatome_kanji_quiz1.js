@@ -1,10 +1,9 @@
 // Ngân hàng đề luyện tập JLPT N3 - Nihongo Soumatome N3 Kanji Phần 1 (Kanji 1 ~ 100)
-// 125 câu hỏi chuẩn 5 dạng Mondai JLPT N3 phủ kín 100/100 chữ Hán (wordId: 1 ~ 100)
-// mondai: 'm1' (漢字読み), 'm2' (表記), 'm3' (文脈規定), 'm4' (言い換え類義), 'm5' (用法)
+// 125 câu hỏi chuẩn form thi Kanji JLPT N3 chính thức: 問題1 (漢字読み: 65 câu) & 問題2 (表記: 60 câu)
 
 window.SOMATOME_KANJI_QUIZ1 = [
   // =========================================================================
-  // MONDAI 1: 漢字読み (Cách đọc Kanji) [46 câu: sk1-001 ~ sk1-046]
+  // MONDAI 1: 漢字読み (Cách đọc Kanji) [65 câu]
   // =========================================================================
   {
     id: "sk1-001",
@@ -420,9 +419,179 @@ window.SOMATOME_KANJI_QUIZ1 = [
     answer: 0,
     explanation: "○○寺 đọc là 〜じ (金閣寺 きんかくじ: Chùa Vàng)."
   },
-
+  {
+    id: "sk1-088",
+    mondai: "m1",
+    wordId: 88,
+    prompt: "次[つぎ]の<u>交差点</u>を右[みぎ]に曲[ま]がってください。",
+    options: ["こうさてん", "こうざてん", "こさてん", "こうしゃてん"],
+    answer: 0,
+    explanation: "交差点 (こうさてん - GIAO XOA ĐIỂM): ngã tư, giao lộ."
+  },
+  {
+    id: "sk1-090",
+    mondai: "m1",
+    wordId: 90,
+    prompt: "日曜日[にちようび]に家族[かぞく]と<u>公園</u>へ行[い]った。",
+    options: ["こえん", "くうえん", "こうえん", "ごうえん"],
+    answer: 2,
+    explanation: "公園 (こうえん - CÔNG VIÊN): công viên."
+  },
+  {
+    id: "sk1-092",
+    mondai: "m1",
+    wordId: 92,
+    prompt: "病院[びょういん]の<u>受付</u>で保険証[ほけんしょう]を出[だ]した。",
+    options: ["うけつけ", "うけづけ", "じゅつけ", "うけつき"],
+    answer: 0,
+    explanation: "受付 (うけつけ - THỤ PHÓ): quầy lễ tân, tiếp nhận."
+  },
+  {
+    id: "sk1-094",
+    mondai: "m1",
+    wordId: 94,
+    prompt: "花粉症[かふんしょう]なので<u>耳鼻科</u>に通[かよ]っている。",
+    options: ["みみはなか", "じぴか", "じびか", "ちびか"],
+    answer: 2,
+    explanation: "耳鼻科 (じびか - NHĨ TỴ KHOA): khoa tai mũi họng."
+  },
+  {
+    id: "sk1-096",
+    mondai: "m1",
+    wordId: 96,
+    prompt: "日本[にほん]のお土産[みやげ]に伝統的[でんとうてき]な<u>人形</u>を買[か]った。",
+    options: ["にんけい", "じんぎょう", "にんかたち", "にんぎょう"],
+    answer: 3,
+    explanation: "人形 (にんぎょう - NHÂN HÌNH): búp bê."
+  },
+  {
+    id: "sk1-098",
+    mondai: "m1",
+    wordId: 98,
+    prompt: "この交差点[こうさてん]は<u>右折</u>禁止[きんし]です。",
+    options: ["うせつ", "みぎせつ", "うぜつ", "ゆうせつ"],
+    answer: 0,
+    explanation: "右折 (うせつ - HỮU CHIẾT): rẽ phải."
+  },
+  {
+    id: "sk1-100",
+    mondai: "m1",
+    wordId: 100,
+    prompt: "火事[かじ]が起[お]きたので<u>消防</u>車[しゃ]が来[き]た。",
+    options: ["しょうぼう", "しょうほう", "じょうぼう", "けしぼう"],
+    answer: 0,
+    explanation: "消防 (しょうぼう - TIÊU PHÒNG): cứu hỏa, phòng cháy chữa cháy."
+  },
+  {
+    id: "sk1-102",
+    mondai: "m1",
+    wordId: 3,
+    prompt: "給料[きゅうりょう]に<u>不満</u>がある社員[しゃいん]が多[おお]い。",
+    options: ["ふばん", "ぶまん", "ふまん", "ふみち"],
+    answer: 2,
+    explanation: "不満 (ふまん - BẤT MÃN): bất mãn, không hài lòng."
+  },
+  {
+    id: "sk1-104",
+    mondai: "m1",
+    wordId: 14,
+    prompt: "出発[しゅっぱつ]の前[まえ]にパスポートがあるか<u>確かめた</u>。",
+    options: ["たしかめた", "きわめた", "さだめた", "みとめた"],
+    answer: 0,
+    explanation: "確かめる (たしかめる - XÁC): kiểm tra, xác minh."
+  },
+  {
+    id: "sk1-106",
+    mondai: "m1",
+    wordId: 47,
+    prompt: "空港[くうこう]で円[えん]をドルに<u>両替</u>した。",
+    options: ["りょうかえ", "りょうがえ", "りょうたい", "りょうかわ"],
+    answer: 1,
+    explanation: "両替 (りょうがえ - LƯỠNG THẾ): đổi tiền lẻ, đổi ngoại tệ."
+  },
+  {
+    id: "sk1-108",
+    mondai: "m1",
+    wordId: 2,
+    prompt: "この店[みせ]は年中[ねんじゅう]<u>無休</u>で営業[えいぎょう]している。",
+    options: ["むやす", "ぶきゅう", "むきゅう", "ないきゅう"],
+    answer: 2,
+    explanation: "無休 (むきゅう - VÔ HƯU): không nghỉ, mở cửa quanh năm."
+  },
+  {
+    id: "sk1-110",
+    mondai: "m1",
+    wordId: 17,
+    prompt: "今日[きょう]のテストは<u>非常に</u>難[むずか]しかった。",
+    options: ["ひじょうに", "びじょうに", "ひしょうに", "いじょうに"],
+    answer: 0,
+    explanation: "非常に (ひじょうに - PHI THƯỜNG): vô cùng, rất."
+  },
+  {
+    id: "sk1-112",
+    mondai: "m1",
+    wordId: 35,
+    prompt: "このレストランの<u>定休日</u>は火曜日[かようび]です。",
+    options: ["ていきゅうひ", "ていきゅうび", "じょうきゅうび", "ていやすび"],
+    answer: 1,
+    explanation: "定休日 (ていきゅうび - ĐỊNH HƯU NHẬT): ngày nghỉ định kỳ."
+  },
+  {
+    id: "sk1-114",
+    mondai: "m1",
+    wordId: 68,
+    prompt: "約束[やくそく]を守[まも]るのは<u>当たり前</u>のことだ。",
+    options: ["とうぜんまえ", "あたりまえ", "あてまえ", "とうまえ"],
+    answer: 1,
+    explanation: "当たり前 (あたりまえ - ĐƯƠNG TIỀN): đương nhiên, hiển nhiên."
+  },
+  {
+    id: "sk1-116",
+    mondai: "m1",
+    wordId: 83,
+    prompt: "引[ひ]っ越[こ]しの手続[てつづ]きに<u>市役所</u>へ行[い]った。",
+    options: ["しやくじょ", "しえきしょ", "しやくしょ", "しやぐしょ"],
+    answer: 2,
+    explanation: "市役所 (しやくしょ - THỊ DỊCH SỞ): tòa thị chính, ủy ban thành phố."
+  },
+  {
+    id: "sk1-118",
+    mondai: "m1",
+    wordId: 12,
+    prompt: "たくさん練習[れんしゅう]したので<u>自信</u>がついた。",
+    options: ["じしん", "じじん", "ししん", "ちしん"],
+    answer: 0,
+    explanation: "自信 (じしん - TỰ TÍN): sự tự tin."
+  },
+  {
+    id: "sk1-120",
+    mondai: "m1",
+    wordId: 45,
+    prompt: "この店[みせ]はカードが使[つか]えず、<u>現金</u>のみです。",
+    options: ["けんきん", "げんぎん", "げんきん", "けんぎん"],
+    answer: 2,
+    explanation: "現金 (げんきん - HIỆN KIM): tiền mặt."
+  },
+  {
+    id: "sk1-122",
+    mondai: "m1",
+    wordId: 60,
+    prompt: "地震[じしん]に<u>備えて</u>水[みず]と食料[しょくりょう]を用意[ようい]した。",
+    options: ["そなえて", "かまえて", "ととのえて", "ささえて"],
+    answer: 0,
+    explanation: "備える (そなえる - BỊ): phòng bị, chuẩn bị sẵn."
+  },
+  {
+    id: "sk1-124",
+    mondai: "m1",
+    wordId: 86,
+    prompt: "財布[さいふ]を拾[ひろ]ったので駅前[えきまえ]の<u>交番</u>に届[とど]けた。",
+    options: ["こうはん", "こうばん", "ごうばん", "きょうばん"],
+    answer: 1,
+    explanation: "交番 (こうばん - GIAO PHIÊN): đồn cảnh sát."
+  },
   // =========================================================================
-  // MONDAI 2: 表記 (Chọn chữ Hán đúng) [41 câu: sk1-047 ~ sk1-087]
+  // MONDAI 2: 表記 (Chọn chữ Hán đúng) [60 câu]
   // =========================================================================
   {
     id: "sk1-047",
@@ -793,403 +962,175 @@ window.SOMATOME_KANJI_QUIZ1 = [
     answer: 1,
     explanation: "差出人 (さしだしにん - SAI XUẤT NHÂN): người gửi thư."
   },
-
-  // =========================================================================
-  // MONDAI 3: 文脈規定 (Chọn từ phù hợp ngữ cảnh) [20 câu: sk1-088 ~ sk1-107]
-  // =========================================================================
-  {
-    id: "sk1-088",
-    mondai: "m3",
-    wordId: 88,
-    prompt: "次[つぎ]の（　　　）を左[ひだり]に曲[ま]がると、銀行[ぎんこう]が見[み]えます。",
-    options: ["交差点", "駐車場", "飛行場", "非常口"],
-    answer: 0,
-    explanation: "交差点 (こうさてん - ngã tư, giao lộ): rẽ trái ở ngã tư tiếp theo."
-  },
   {
     id: "sk1-089",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 89,
-    prompt: "車[くるま]が多[おお]くて危[あぶ]ないので、（　　　）を渡[わた]って向[む]こう側[がわ]へ行[い]った。",
-    options: ["線路", "歩道橋", "降車口", "窓口"],
+    prompt: "安全[あんぜん]のために<u>（ほどうきょう）</u>を渡[わた]りましょう。",
+    options: ["歩道校", "歩道橋", "歩道高", "歩道境"],
     answer: 1,
-    explanation: "歩道橋 (ほどうきょう - cầu vượt bộ hành): đi qua cầu vượt sang bên kia đường."
-  },
-  {
-    id: "sk1-090",
-    mondai: "m3",
-    wordId: 90,
-    prompt: "毎朝[まいあさ]、近[ちか]くの（　　　）でジョギングをしている。",
-    options: ["公園", "薬局", "交番", "市役所"],
-    answer: 0,
-    explanation: "公園 (こうえん - công viên): chạy bộ mỗi sáng ở công viên gần nhà."
+    explanation: "歩道橋 (ほどうきょう - BỘ ĐẠO KIỀU): cầu vượt cho người đi bộ."
   },
   {
     id: "sk1-091",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 91,
-    prompt: "来年[らいねん]の春[はる]、東京[とうきょう]の大学[だいがく]を（　　　）する予定[よてい]だ。",
-    options: ["送信", "受験", "駐車", "断水"],
-    answer: 1,
-    explanation: "受験する (じゅけんする - dự thi): dự thi vào đại học ở Tokyo."
-  },
-  {
-    id: "sk1-092",
-    mondai: "m3",
-    wordId: 92,
-    prompt: "病院[びょういん]に着[つ]いたら、まず（　　　）で保険証[ほけんしょう]を出[だ]してください。",
-    options: ["受付", "両替", "目次", "座席"],
-    answer: 0,
-    explanation: "受付 (うけつけ - quầy lễ tân, quầy tiếp nhận): xuất trình thẻ bảo hiểm ở quầy tiếp tân."
+    prompt: "来年[らいねん]の春[はる]に大学[だいがく]を<u>（じゅけん）</u>する予定[よてい]だ。",
+    options: ["受検", "授検", "受験", "授験"],
+    answer: 2,
+    explanation: "受験 (じゅけん - THỤ NGHIỆM): dự thi, đi thi."
   },
   {
     id: "sk1-093",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 93,
-    prompt: "おなかが痛[いた]くて熱[ねつ]もあるので、病院[びょういん]の（　　　）へ行[い]った。",
-    options: ["内科", "耳鼻科", "整形外科", "産婦人科"],
-    answer: 0,
-    explanation: "内科 (ないか - khoa nội): đau bụng và sốt thì đi khám khoa nội."
-  },
-  {
-    id: "sk1-094",
-    mondai: "m3",
-    wordId: 94,
-    prompt: "花粉症[かふんしょう]で鼻[はな]がつらいので、（　　　）で診[み]てもらった。",
-    options: ["外科", "耳鼻科", "薬局", "整形外科"],
-    answer: 1,
-    explanation: "耳鼻科 (じびか - khoa tai mũi họng): dị ứng phấn hoa khó chịu ở mũi thì khám khoa tai mũi họng."
+    prompt: "お腹[なか]が痛[いた]いので<u>（ないか）</u>で診[み]てもらった。",
+    options: ["内課", "内化", "内科", "内家"],
+    answer: 2,
+    explanation: "内科 (ないか - NỘI KHOA): khoa nội."
   },
   {
     id: "sk1-095",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 95,
-    prompt: "母[はは]は結婚[けっこん]してからずっと（　　　）として家族[かぞく]を支[ささ]えている。",
-    options: ["女優", "観客", "主婦", "役員"],
-    answer: 2,
-    explanation: "主婦 (しゅふ - người nội trợ): làm nội trợ chăm lo cho gia đình."
-  },
-  {
-    id: "sk1-096",
-    mondai: "m3",
-    wordId: 96,
-    prompt: "娘[むすめ]の誕生日[たんじょうび]にかわいい（　　　）をプレゼントした。",
-    options: ["人形", "図形", "形式", "数式"],
-    answer: 0,
-    explanation: "人形 (にんぎょう - búp bê): tặng búp bê dễ thương cho con gái."
+    prompt: "母[はは]は毎日[まいにち]家事[かじ]をする専業[せんぎょう]<u>（しゅふ）</u>です。",
+    options: ["主夫", "主婦", "主父", "主負"],
+    answer: 1,
+    explanation: "主婦 (しゅふ - CHỦ PHỤ): người nội trợ (nữ)."
   },
   {
     id: "sk1-097",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 97,
-    prompt: "階段[かいだん]から落[お]ちて右足[みぎあし]を（　　　）してしまった。",
-    options: ["出血", "骨折", "分解", "通過"],
-    answer: 1,
-    explanation: "骨折する (こっせつする - bị gãy xương): ngã cầu thang bị gãy xương chân phải."
-  },
-  {
-    id: "sk1-098",
-    mondai: "m3",
-    wordId: 98,
-    prompt: "この道[みち]は次[つぎ]の信号[しんごう]で（　　　）禁止[きんし]なので、まっすぐ行[い]ってください。",
-    options: ["右折", "骨折", "停車", "開閉"],
+    prompt: "スキーで転[ころ]んで足[あし]の<u>（ほね）</u>を折[お]ってしまった。",
+    options: ["骨", "肩", "腰", "胃"],
     answer: 0,
-    explanation: "右折禁止 (うせつきんし - cấm rẽ phải): đèn tín hiệu tiếp theo cấm rẽ phải."
+    explanation: "骨 (ほね - CỐT): xương."
   },
   {
     id: "sk1-099",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 99,
-    prompt: "財布[さいふ]をなくして電車賃[でんしゃちん]がなく、（　　　）しまった。",
-    options: ["困って", "願って", "認めて", "備えて"],
-    answer: 0,
-    explanation: "困る (こまる - gặp rắc rối, bối rối): mất ví không có tiền đi tàu nên gặp rắc rối."
-  },
-  {
-    id: "sk1-100",
-    mondai: "m3",
-    wordId: 100,
-    prompt: "間違[まちが]えて書[か]いた字[じ]を（　　　）で消[け]した。",
-    options: ["灰皿", "消しゴム", "ごみ箱", "整理券"],
+    prompt: "財布[さいふ]を忘[わす]れてとても<u>（こまった）</u>。",
+    options: ["因った", "困った", "固った", "囲った"],
     answer: 1,
-    explanation: "消しゴム (けしゴム - cục tẩy): tẩy chữ viết sai bằng cục tẩy."
+    explanation: "困る (こまる - KHỐN): gặp khó khăn, lúng túng."
   },
   {
     id: "sk1-101",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 1,
-    prompt: "レストランの横[よこ]に十台[じゅうだい]ほど停[と]められる（　　　）がある。",
-    options: ["駐車場", "飛行場", "遊園地", "動物園"],
-    answer: 0,
-    explanation: "駐車場 (ちゅうしゃじょう - bãi đỗ xe): bãi đỗ xe đỗ được khoảng 10 chiếc."
-  },
-  {
-    id: "sk1-102",
-    mondai: "m3",
-    wordId: 3,
-    prompt: "休日[きゅうじつ]のショッピングモールは駐車場[ちゅうしゃじょう]がすぐ（　　　）になる。",
-    options: ["満車", "満員", "不満", "未満"],
-    answer: 0,
-    explanation: "満車 (まんしゃ - kín chỗ đỗ xe): dùng cho bãi đỗ xe; còn 満員 dùng cho người."
+    prompt: "駅前[えきまえ]の道路[どうろ]は<u>（ちゅうしゃ）</u>禁止[きんし]です。",
+    options: ["注車", "駐軍", "駐車", "住車"],
+    answer: 2,
+    explanation: "駐車 (ちゅうしゃ - TRÚ XA): đỗ xe."
   },
   {
     id: "sk1-103",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 8,
-    prompt: "水道[すいどう]工事[こうじ]のため、明日[あした]の午後[ごご]は二時間[にじかん]（　　　）になります。",
-    options: ["無断", "断水", "横断", "禁止"],
+    prompt: "工事[こうじ]のため、明日[あした]の午前[ごぜん]は<u>（だんすい）</u>します。",
+    options: ["段水", "断水", "団水", "談水"],
     answer: 1,
-    explanation: "断水 (だんすい - mất nước, cúp nước): do sửa đường ống nước nên bị cúp nước 2 tiếng."
-  },
-  {
-    id: "sk1-104",
-    mondai: "m3",
-    wordId: 14,
-    prompt: "家[いえ]を出[で]る前[まえ]に、ガスを消[け]したかどうか（　　　）。",
-    options: ["確かめた", "断った", "押さえた", "捨てた"],
-    answer: 0,
-    explanation: "確かめる (たしかめる - kiểm tra, xác minh): kiểm tra xem đã tắt bếp gas chưa."
+    explanation: "断水 (だんすい - ĐOẠN THỦY): mất nước, cúp nước."
   },
   {
     id: "sk1-105",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 32,
-    prompt: "この快速[かいそく]電車[でんしゃ]は小[ちい]さな駅[えき]を（　　　）して走[はし]る。",
-    options: ["通過", "停車", "駐車", "横断"],
-    answer: 0,
-    explanation: "通過する (つうかする - chạy qua không dừng): tàu nhanh chạy qua các ga nhỏ."
-  },
-  {
-    id: "sk1-106",
-    mondai: "m3",
-    wordId: 47,
-    prompt: "雨[あめ]にぬれてしまったので、家[いえ]に帰[かえ]ってすぐ服[ふく]を（　　　）。",
-    options: ["着替えた", "両替した", "取り替えた", "片付けた"],
-    answer: 0,
-    explanation: "着替える (きがえる - thay quần áo): bị ướt mưa nên về nhà thay quần áo ngay."
+    prompt: "特急[とっきゅう]電車[でんしゃ]はこの駅[えき]を<u>（つうか）</u>します。",
+    options: ["通化", "通科", "通過", "通課"],
+    answer: 2,
+    explanation: "通過 (つうか - THÔNG QUÁ): đi qua không dừng."
   },
   {
     id: "sk1-107",
-    mondai: "m3",
+    mondai: "m2",
     wordId: 63,
-    prompt: "会議[かいぎ]で新[あたら]しいイベントの（　　　）をいくつか出[だ]した。",
-    options: ["案", "席", "差", "点"],
-    answer: 0,
-    explanation: "案 (あん - phương án, đề xuất): đưa ra một vài phương án cho sự kiện mới."
-  },
-
-  // =========================================================================
-  // MONDAI 4: 言い換え類義 (Tìm từ/cụm từ gần nghĩa nhất) [9 câu: sk1-108 ~ sk1-116]
-  // =========================================================================
-  {
-    id: "sk1-108",
-    mondai: "m4",
-    wordId: 2,
-    prompt: "この博物館[はくぶつかん]は学生[がくせい]なら<u>無料[むりょう]</u>で入[はい]れる。",
-    options: ["お金[かね]を払[はら]わないで", "予約[よやく]しないで", "並[なら]ばないで", "休[やす]まないで"],
-    answer: 0,
-    explanation: "無料 (miễn phí) = お金を払わないで (không phải trả tiền)."
+    prompt: "係[かかり]の人[ひと]が席[せき]まで<u>（あんない）</u>してくれた。",
+    options: ["安内", "案内", "暗内", "按内"],
+    answer: 1,
+    explanation: "案内 (あんない - ÁN NỘI): hướng dẫn, chỉ dẫn."
   },
   {
     id: "sk1-109",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 15,
-    prompt: "出発[しゅっぱつ]の前[まえ]にパスポートを<u>確認[かくにん]</u>した。",
-    options: ["用意[ようい]した", "確[たし]かめた", "見[み]せた", "受[う]け取[と]った"],
+    prompt: "彼[かれ]は自分[じぶん]のミスを素直[すなお]に<u>（みとめた）</u>。",
+    options: ["確めた", "認めた", "信めた", "定めた"],
     answer: 1,
-    explanation: "確認する (xác nhận) ≈ 確かめる (kiểm tra cho chắc chắn)."
-  },
-  {
-    id: "sk1-110",
-    mondai: "m4",
-    wordId: 17,
-    prompt: "今日[きょう]の試験[しけん]は<u>非常[ひじょう]に</u>難[むずか]しかった。",
-    options: ["少[すこ]し", "ぜんぜん", "とても", "たぶん"],
-    answer: 2,
-    explanation: "非常に (vô cùng, cực kỳ) ≈ とても (rất)."
+    explanation: "認める (みとめる - NHẬN): thừa nhận, công nhận."
   },
   {
     id: "sk1-111",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 22,
-    prompt: "この道[みち]は車[くるま]が多[おお]くて<u>危険[きけん]</u>です。",
-    options: ["便利[べんり]です", "危[あぶ]ないです", "安全[あんぜん]です", "普通[ふつう]です"],
+    prompt: "夜[よる]遅[おそ]くに一人[ひとり]で歩[ある]くのは<u>（きけん）</u>だ。",
+    options: ["危検", "危険", "機険", "記険"],
     answer: 1,
-    explanation: "危険だ (nguy hiểm) ≈ 危ない (nguy hiểm)."
-  },
-  {
-    id: "sk1-112",
-    mondai: "m4",
-    wordId: 35,
-    prompt: "最近[さいきん]、仕事[しごと]がやっと<u>安定[あんてい]</u>してきた。",
-    options: ["落[お]ち着[つ]いてきた", "忙[いそが]しくなってきた", "難[むずか]しくなってきた", "終[お]わってきた"],
-    answer: 0,
-    explanation: "安定する (ổn định) ≈ 落ち着く (ổn định, lắng dịu)."
+    explanation: "危険 (きけん - NGUY HIỂM): nguy hiểm."
   },
   {
     id: "sk1-113",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 51,
-    prompt: "次[つぎ]の旅行[りょこう]の場所[ばしょ]はまだ<u>未定[みてい]</u>だ。",
-    options: ["もう決[き]まっている", "まだ決[き]まっていない", "もう終[お]わった", "まだ始[はじ]まっていない"],
+    prompt: "次[つぎ]の会議[かいぎ]の日程[にってい]はまだ<u>（みてい）</u>です。",
+    options: ["末定", "未定", "味定", "見定"],
     answer: 1,
-    explanation: "未定 (chưa quyết định) = まだ決まっていない."
-  },
-  {
-    id: "sk1-114",
-    mondai: "m4",
-    wordId: 68,
-    prompt: "借[か]りたものを返[かえ]すのは<u>当[あ]たり前[まえ]</u>のことだ。",
-    options: ["めずらしい", "無理[むり]な", "当然[とうぜん]の", "特別[とくべつ]な"],
-    answer: 2,
-    explanation: "当たり前 (đương nhiên) ≈ 当然 (đương nhiên, lẽ tất nhiên)."
+    explanation: "未定 (みてい - VỊ ĐỊNH): chưa quyết định."
   },
   {
     id: "sk1-115",
-    mondai: "m4",
+    mondai: "m2",
     wordId: 72,
-    prompt: "先生[せんせい]の<u>解説[かいせつ]</u>のおかげで問題[もんだい]が解[と]けた。",
-    options: ["説明[せつめい]", "質問[しつもん]", "予約[よやく]", "応援[おうえん]"],
-    answer: 0,
-    explanation: "解説 (giải thích, bình giải) ≈ 説明 (giải thích)."
+    prompt: "先生[せんせい]の説明[せつめい]をよく<u>（りかい）</u>できた。",
+    options: ["理会", "理改", "理解", "理界"],
+    answer: 2,
+    explanation: "理解 (りかい - LÝ GIẢI): sự thấu hiểu."
   },
-  {
-    id: "sk1-116",
-    mondai: "m4",
-    wordId: 83,
-    prompt: "このアプリは旅行[りょこう]のときにとても<u>役[やく]に立[た]つ</u>。",
-    options: ["便利[べんり]で助[たす]かる", "お金[かね]がかかる", "時間[じかん]がかかる", "使[つか]いにくい"],
-    answer: 0,
-    explanation: "役に立つ (có ích) ≈ 便利で助かる (tiện lợi và giúp ích)."
-  },
-
-  // =========================================================================
-  // MONDAI 5: 用法 (Chọn câu dùng từ đúng nhất) [9 câu: sk1-117 ~ sk1-125]
-  // =========================================================================
   {
     id: "sk1-117",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 6,
-    prompt: "関心[かんしん]",
-    options: [
-      "この映画[えいが]を見[み]て、とても関心[かんしん]して泣[な]いた。",
-      "最近[さいきん]、日本[にほん]の歴史[れきし]に関心[かんしん]を持[も]つようになった。",
-      "毎日[まいにち]関心[かんしん]に勉強[べんきょう]している。",
-      "友達[ともだち]に傘[かさ]を借[か]りて関心[かんしん]を言[い]った。"
-    ],
+    prompt: "日本[にほん]の文化[ぶんか]に<u>（かんする）</u>本[ほん]を読[よ]んでいる。",
+    options: ["係する", "関する", "開する", "間する"],
     answer: 1,
-    explanation: "関心を持つ (có sự quan tâm đến...). Câu 1 nhầm với 感動 (cảm động); câu 3 nhầm với 熱心 (chăm chỉ); câu 4 nhầm với 感謝 (cảm ơn)."
-  },
-  {
-    id: "sk1-118",
-    mondai: "m5",
-    wordId: 12,
-    prompt: "信用[しんよう]",
-    options: [
-      "あの店[みせ]の料理[りょうり]はとても信用[しんよう]でおいしい。",
-      "約束[やくそく]をいつも守[まも]る彼[かれ]は、みんなから信用[しんよう]されている。",
-      "テストで百点[ひゃくてん]を取[と]る信用[しんよう]がある。",
-      "毎日[まいにち]ニュースを信用[しんよう]している。"
-    ],
-    answer: 1,
-    explanation: "信用する/される (tín nhiệm, tin tưởng ai đó). Câu 3 phải dùng 自信 (tự tin)."
+    explanation: "関する (かんする - QUAN): liên quan đến."
   },
   {
     id: "sk1-119",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 36,
-    prompt: "欠席[けっせき]",
-    options: [
-      "体調[たいちょう]が悪[わる]いので、今日[きょう]の授業[じゅぎょう]を欠席[けっせき]した。",
-      "電車[でんしゃ]の欠席[けっせき]に座[すわ]った。",
-      "お店[みせ]が欠席[けっせき]なので閉[し]まっている。",
-      "財布[さいふ]のお金[かね]が欠席[けっせき]している。"
-    ],
-    answer: 0,
-    explanation: "欠席する (vắng mặt ở buổi học, cuộc họp, sự kiện). Không dùng cho ghế trống, cửa hàng nghỉ hay thiếu tiền."
-  },
-  {
-    id: "sk1-120",
-    mondai: "m5",
-    wordId: 45,
-    prompt: "現[あらわ]れる",
-    options: [
-      "部屋[へや]を片付[かたづ]けたら、机[つくえ]が現[あらわ]れた。",
-      "雲[くも]の間[あいだ]から美[うつく]しい富士山[ふじさん]が現[あらわ]れた。",
-      "気持[きも]ちを言葉[ことば]で現[あらわ]れるのは難[むずか]しい。",
-      "スーパーで新[あたら]しいリンゴを現[あらわ]れた。"
-    ],
+    prompt: "風邪[かぜ]を引[ひ]いて授業[じゅぎょう]を<u>（けっせき）</u>した。",
+    options: ["欠度", "欠席", "決席", "結席"],
     answer: 1,
-    explanation: "現れる〈自〉(xuất hiện, hiện ra): 富士山が現れた (núi Phú Sĩ hiện ra từ giữa mây). Câu 3 phải dùng 表現する/表す."
+    explanation: "欠席 (けっせき - KHUYẾT TỊCH): vắng mặt."
   },
   {
     id: "sk1-121",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 58,
-    prompt: "助[たす]ける",
-    options: [
-      "川[かわ]におぼれた子[こ]どもを近[ちか]くの人[ひと]が助[たす]けた。",
-      "母[はは]の料理[りょうり]を毎晩[まいばん]助[たす]けている。",
-      "先生[せんせい]に漢字[かんじ]の読[よ]み方[かた]を助[たす]けてもらった。",
-      "重[おも]いドアを助[たす]けて開[あ]けた。"
-    ],
+    prompt: "道[みち]に迷[まよ]ったとき、親切[しんせつ]な人[ひと]に<u>（たすけられた）</u>。",
+    options: ["助けられた", "取けられた", "除けられた", "防けられた"],
     answer: 0,
-    explanation: "助ける (cứu mạng, cứu giúp người gặp nguy hiểm/khó khăn). Giúp việc nhà/lặt vặt dùng 手伝う."
-  },
-  {
-    id: "sk1-122",
-    mondai: "m5",
-    wordId: 60,
-    prompt: "備[そな]える",
-    options: [
-      "朝[あさ]ご飯[はん]をテーブルに備[そな]えて食[た]べた。",
-      "台風[たいふう]に備[そな]えて、懐中電灯[かいちゅうでんとう]と水[みず]を買[か]っておいた。",
-      "友達[ともだち]の誕生日[たんじょうび]にプレゼントを備[そな]えた。",
-      "明日[あした]のテストの点数[てんすう]を備[そな]えている。"
-    ],
-    answer: 1,
-    explanation: "〜に備える (phòng bị, chuẩn bị trước cho tình huống xấu như bão, động đất, kỳ thi)."
+    explanation: "助ける (たすける - TRỢ): cứu, giúp đỡ."
   },
   {
     id: "sk1-123",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 71,
-    prompt: "様子[ようす]",
-    options: [
-      "この服[ふく]の様子[ようす]はとてもすてきだ。",
-      "彼[かれ]はさっきから元気[げんき]がない様子[ようす]だ。",
-      "レストランの様子[ようす]を予約[よやく]した。",
-      "毎日[まいにち]様子[ようす]を飲[の]んでいる。"
-    ],
+    prompt: "猫[ねこ]の<u>（ようす）</u>がいつもと違[ちが]うので心配[しんぱい]だ。",
+    options: ["洋子", "様子", "陽子", "養子"],
     answer: 1,
-    explanation: "様子 (dáng vẻ, tình hình, trạng thái bên ngoài của người/vật): 元気がない様子だ (trông có vẻ không khỏe)."
-  },
-  {
-    id: "sk1-124",
-    mondai: "m5",
-    wordId: 86,
-    prompt: "交換[こうかん]",
-    options: [
-      "壊[こわ]れた時計[とけい]を新[あたら]しいものと交換[こうかん]してもらった。",
-      "バスを降[お]りる前[まえ]に千円札[せんえんさつ]を交換[こうかん]した。",
-      "帰[かえ]ったらすぐ服[ふく]を交換[こうかん]する。",
-      "駅[えき]で電車[でんしゃ]を交換[こうかん]して帰[かえ]った。"
-    ],
-    answer: 0,
-    explanation: "交換する (trao đổi, đổi hàng lỗi lấy hàng mới). Đổi tiền dùng 両替, thay đồ dùng 着替える, đổi tàu dùng 乗り換える."
+    explanation: "様子 (ようす - DẠNG TỬ): dáng vẻ, tình hình."
   },
   {
     id: "sk1-125",
-    mondai: "m5",
+    mondai: "m2",
     wordId: 98,
-    prompt: "折[お]れる",
-    options: [
-      "強[つよ]い風[かぜ]で庭[にわ]の木[き]の枝[えだ]が折[お]れてしまった。",
-      "紙[かみ]を半分[はんぶん]に折[お]れてください。",
-      "コップを落[お]として折[お]れてしまった。",
-      "シャツのボタンが折[お]れてなくなった。"
-    ],
-    answer: 0,
-    explanation: "折れる〈自〉(bị gãy — dùng cho vật dài như cành cây, xương, bút chì). Câu 2 phải dùng tha động từ 折る; câu 3 cốc vỡ dùng 割れる; câu 4 khuy áo đứt dùng 取れる."
+    prompt: "子[こ]どものころ、よく<u>（おりがみ）</u>で鶴[つる]を作[つく]った。",
+    options: ["祈り紙", "折り紙", "降り紙", "売り紙"],
+    answer: 1,
+    explanation: "折り紙 (おりがみ - CHIẾT CHỈ): nghệ thuật gấp giấy origami."
   }
 ];
