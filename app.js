@@ -48,6 +48,11 @@
     return lessons.find((l) => l.id === state.lessonId) || lessons[0];
   }
 
+  function getWordKey(wordId) {
+    const lesson = getCurrentLesson();
+    return `${lesson.storagePrefix || ""}${wordId}`;
+  }
+
   // =========================================================================
   // HELPERS: FURIGANA, SPEECH, ESCAPE
   // =========================================================================
@@ -91,6 +96,7 @@
     if (type === "名・スル") return `<span class="badge badge-both">〈名・スル〉Danh động từ</span>`;
     if (type === "イ形") return `<span class="badge badge-ta">〈イ形〉Tính từ đuôi い</span>`;
     if (type === "ナ形") return `<span class="badge badge-both">〈ナ形〉Tính từ đuôi な</span>`;
+    if (type === "漢字") return `<span class="badge badge-han">〈漢字〉Chữ Hán N3</span>`;
     return `<span class="badge badge-particle">${type || ""}</span>`;
   }
 
@@ -245,9 +251,9 @@
     return lesson.vocab.filter((w) => {
       if (!inSelectedRange(w.id, rId)) return false;
       if (type !== "all" && w.type !== type) return false;
-      if (status === "learned" && !state.learned[w.id]) return false;
-      if (status === "unlearned" && state.learned[w.id]) return false;
-      if (status === "bookmarked" && !state.bookmarked[w.id]) return false;
+      if (status === "learned" && !state.learned[getWordKey(w.id)]) return false;
+      if (status === "unlearned" && state.learned[getWordKey(w.id)]) return false;
+      if (status === "bookmarked" && !state.bookmarked[getWordKey(w.id)]) return false;
       if (q) {
         const hay = `${w.id} ${w.kana} ${w.kanji} ${w.hanViet} ${w.kanjiDetail} ${w.meaning} ${w.notes || ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
@@ -259,8 +265,8 @@
   function updateStats() {
     const lesson = getCurrentLesson();
     const total = lesson.vocab.length;
-    const learnedCount = lesson.vocab.filter((w) => state.learned[w.id]).length;
-    const bookmarkedCount = lesson.vocab.filter((w) => state.bookmarked[w.id]).length;
+    const learnedCount = lesson.vocab.filter((w) => state.learned[getWordKey(w.id)]).length;
+    const bookmarkedCount = lesson.vocab.filter((w) => state.bookmarked[getWordKey(w.id)]).length;
     const exCount = lesson.vocab.reduce((acc, w) => acc + (w.examples ? w.examples.length : 0), 0);
 
     statTotal.textContent = total;
@@ -281,8 +287,8 @@
 
     vocabList.innerHTML = items
       .map((w) => {
-        const isLearned = !!state.learned[w.id];
-        const isStar = !!state.bookmarked[w.id];
+        const isLearned = !!state.learned[getWordKey(w.id)];
+        const isStar = !!state.bookmarked[getWordKey(w.id)];
         const exHTML = (w.examples || [])
           .map(
             (ex, idx) => `
@@ -331,9 +337,9 @@
   vocabList.addEventListener("click", (e) => {
     const learnBtn = e.target.closest(".learn-btn");
     if (learnBtn) {
-      const id = learnBtn.dataset.id;
-      state.learned[id] = !state.learned[id];
-      if (!state.learned[id]) delete state.learned[id];
+      const k = getWordKey(learnBtn.dataset.id);
+      state.learned[k] = !state.learned[k];
+      if (!state.learned[k]) delete state.learned[k];
       saveState();
       renderVocabList();
       return;
@@ -341,9 +347,9 @@
 
     const starBtn = e.target.closest(".star-btn");
     if (starBtn) {
-      const id = starBtn.dataset.id;
-      state.bookmarked[id] = !state.bookmarked[id];
-      if (!state.bookmarked[id]) delete state.bookmarked[id];
+      const k = getWordKey(starBtn.dataset.id);
+      state.bookmarked[k] = !state.bookmarked[k];
+      if (!state.bookmarked[k]) delete state.bookmarked[k];
       saveState();
       renderVocabList();
       return;
@@ -377,7 +383,7 @@
     if (!fcCards.length) return;
     const w = fcCards[fcIndex];
     fcCounter.textContent = `Thẻ ${fcIndex + 1} / ${fcCards.length} • #${w.id}`;
-    fcMarkLearnedBtn.textContent = state.learned[w.id] ? "✓ Đã thuộc (Bỏ)" : "✓ Đánh dấu thuộc";
+    fcMarkLearnedBtn.textContent = state.learned[getWordKey(w.id)] ? "✓ Đã thuộc (Bỏ)" : "✓ Đánh dấu thuộc";
 
     if (!fcFlipped) {
       fcStage.innerHTML = `
@@ -455,8 +461,9 @@
   fcMarkLearnedBtn.addEventListener("click", () => {
     const w = fcCards[fcIndex];
     if (!w) return;
-    state.learned[w.id] = !state.learned[w.id];
-    if (!state.learned[w.id]) delete state.learned[w.id];
+    const k = getWordKey(w.id);
+    state.learned[k] = !state.learned[k];
+    if (!state.learned[k]) delete state.learned[k];
     saveState();
     renderFlashcard();
     renderVocabList();

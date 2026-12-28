@@ -1,8 +1,20 @@
-// Danh sách tổng hợp các bài học trong Japanese App (Mimi Kara Oboeru Goi N3)
+// Danh sách tổng hợp các bài học trong Japanese App (100% Offline)
 // Để thêm bài học mới sau này:
 // 1. Tạo file data/unitXX.js và data/unitXX_quiz.js
 // 2. Nhúng <script src="./data/unitXX.js"></script> vào index.html
 // 3. Thêm bài học vào mảng window.JP_LESSONS bên dưới và thêm file vào sw.js
+
+const SOMATOME_KANJI_ALL = [
+  ...(window.SOMATOME_KANJI_PART1 || []),
+  ...(window.SOMATOME_KANJI_PART2 || []),
+  ...(window.SOMATOME_KANJI_PART3 || [])
+];
+
+const SOMATOME_KANJI_QUIZ_ALL = [
+  ...(window.SOMATOME_KANJI_QUIZ1 || []),
+  ...(window.SOMATOME_KANJI_QUIZ2 || []),
+  ...(window.SOMATOME_KANJI_QUIZ3 || [])
+];
 
 const UNIT05_ALL_VOCAB = [
   ...(window.UNIT05_PART1 || []),
@@ -37,12 +49,31 @@ const ALL_171_510_QUIZ = [
 
 window.JP_LESSONS = [
   {
+    id: "somatome-n3-kanji-1-250",
+    storagePrefix: "kanji:",
+    level: "N3",
+    book: "Nihongo Somatome N3 Kanji",
+    title: "Somatome N3 Kanji — Chữ Hán 1 ~ 250",
+    shortTitle: "Somatome Kanji: 1~250 (250 chữ)",
+    description: "Toàn bộ 250 chữ Hán đầu tiên trong sách Nihongo Somatome N3 Kanji (Tuần 1 ~ Tuần 5) kèm âm On/Kun, Hán Việt, từ ghép, 475 ví dụ Furigana và 323 câu luyện tập JLPT N3.",
+    ranges: [
+      { id: "all", label: "Tất cả (1~250)", min: 1, max: 250 },
+      { id: "1-50", label: "Chữ Hán 1~50 (Tuần 1)", min: 1, max: 50 },
+      { id: "51-100", label: "Chữ Hán 51~100 (Tuần 1-2)", min: 51, max: 100 },
+      { id: "101-150", label: "Chữ Hán 101~150 (Tuần 2-3)", min: 101, max: 150 },
+      { id: "151-200", label: "Chữ Hán 151~200 (Tuần 3-4)", min: 151, max: 200 },
+      { id: "201-250", label: "Chữ Hán 201~250 (Tuần 4-5)", min: 201, max: 250 }
+    ],
+    vocab: SOMATOME_KANJI_ALL,
+    quiz: SOMATOME_KANJI_QUIZ_ALL
+  },
+  {
     id: "mimi-n3-all-171-510",
     level: "N3",
     book: "Mimi Kara Oboeru Goi N3",
-    title: "Tổng hợp Toàn bộ (171 ~ 510)",
-    shortTitle: "Tổng hợp: 171~510 (340 từ)",
-    description: "Toàn bộ 340 từ vựng, hơn 800 ví dụ Furigana và 500 câu hỏi luyện tập JLPT N3 từ 171 đến 510.",
+    title: "Mimi Kara Goi — Tổng hợp (171 ~ 510)",
+    shortTitle: "Mimi Goi: 171~510 (340 từ)",
+    description: "Toàn bộ 340 từ vựng, 825 ví dụ Furigana và 500 câu hỏi luyện tập JLPT N3 từ 171 đến 510.",
     ranges: [
       { id: "all", label: "Tất cả (171~510)", min: 171, max: 510 },
       { id: "171-220", label: "Unit 02b: Động từ A (171~220)", min: 171, max: 220 },
