@@ -4,6 +4,19 @@
 // 2. Nhúng <script src="./data/unitXX.js"></script> vào index.html
 // 3. Thêm bài học vào mảng window.JP_LESSONS bên dưới và thêm file vào sw.js
 
+const BUNPOU_ALL = [
+  ...(window.BUNPOU_PART1 || []),
+  ...(window.BUNPOU_PART2 || []),
+  ...(window.BUNPOU_PART3 || [])
+];
+
+const BUNPOU_QUIZ_ALL = [
+  ...(window.BUNPOU_TEACHER_QUIZ || []),
+  ...(window.BUNPOU_QUIZ1 || []),
+  ...(window.BUNPOU_QUIZ2 || []),
+  ...(window.BUNPOU_QUIZ3 || [])
+];
+
 const SOMATOME_KANJI_ALL = [
   ...(window.SOMATOME_KANJI_PART1 || []),
   ...(window.SOMATOME_KANJI_PART2 || []),
@@ -48,6 +61,26 @@ const ALL_171_510_QUIZ = [
 ];
 
 window.JP_LESSONS = [
+  {
+    id: "mimi-n3-bunpou-1-50",
+    storagePrefix: "bunpou:",
+    isGrammar: true,
+    level: "N3",
+    book: "Mimi Kara Oboeru Bunpou N3",
+    title: "Mimi Kara Ngữ pháp — 50 mẫu đầu (1 ~ 50)",
+    shortTitle: "Mimi Ngữ pháp: 1~50 (50 mẫu)",
+    description: "50 mẫu ngữ pháp đầu tiên trong sách Mimi Kara Oboeru Bunpou N3 (Unit 01 ~ Unit 05) kèm cách kết nối (接続), 285 ví dụ Furigana và 182 câu luyện tập JLPT N3 (gồm đề chuẩn Form thầy/cô & sắp xếp dấu sao ★).",
+    ranges: [
+      { id: "all", label: "Tất cả (1~50)", min: 1, max: 50 },
+      { id: "1-8", label: "Unit 01 (Mẫu 1~8)", min: 1, max: 8 },
+      { id: "9-15", label: "Unit 02 (Mẫu 9~15)", min: 9, max: 15 },
+      { id: "16-28", label: "Unit 03 (Mẫu 16~28)", min: 16, max: 28 },
+      { id: "29-38", label: "Unit 04 (Mẫu 29~38)", min: 29, max: 38 },
+      { id: "39-50", label: "Unit 05 (Mẫu 39~50)", min: 39, max: 50 }
+    ],
+    vocab: BUNPOU_ALL,
+    quiz: BUNPOU_QUIZ_ALL
+  },
   {
     id: "somatome-n3-kanji-1-250",
     storagePrefix: "kanji:",

@@ -97,6 +97,7 @@
     if (type === "イ形") return `<span class="badge badge-ta">〈イ形〉Tính từ đuôi い</span>`;
     if (type === "ナ形") return `<span class="badge badge-both">〈ナ形〉Tính từ đuôi な</span>`;
     if (type === "漢字") return `<span class="badge badge-han">〈漢字〉Chữ Hán N3</span>`;
+    if (type === "文法") return `<span class="badge badge-both">〈文法〉Ngữ pháp N3</span>`;
     return `<span class="badge badge-particle">${type || ""}</span>`;
   }
 
@@ -322,7 +323,7 @@
 
             <div class="vocab-body">
               <div class="hanviet-box">
-                <strong>Chữ Hán (${w.hanViet}):</strong> ${w.kanjiDetail}
+                <strong>${w.type === "文法" ? w.hanViet : `Chữ Hán (${w.hanViet})`}:</strong> ${w.kanjiDetail}
               </div>
               <div class="vocab-meaning">${w.meaning}</div>
               ${w.notes ? `<div class="vocab-notes">📌 ${w.notes}</div>` : ""}
@@ -562,6 +563,26 @@
       code: "問題5 • 用法",
       title: "Cách dùng từ (用法)",
       instruction: "Chọn câu sử dụng từ cho sẵn ĐÚNG nhất:"
+    },
+    g1: {
+      code: "問題1 • 文の文法1",
+      title: "Điền ngữ pháp vào chỗ trống (文の文法1)",
+      instruction: "Chọn đáp án đúng nhất điền vào （　　　）:"
+    },
+    g2: {
+      code: "問題2 • 文の文法2 (★)",
+      title: "Sắp xếp câu tìm vị trí ★ (並べ替え)",
+      instruction: "Sắp xếp 4 mảnh câu vào ＿ ＿ ★ ＿ và chọn mảnh nằm ở vị trí ★:"
+    },
+    g3: {
+      code: "問題3 • 接続",
+      title: "Cách kết nối ngữ pháp (接続)",
+      instruction: "Chọn hình thức chia / kết nối đúng đứng trước mẫu ngữ pháp:"
+    },
+    g4: {
+      code: "問題4 • 意味・類義",
+      title: "Phân biệt sắc thái & Nghĩa (意味・類義)",
+      instruction: "Chọn đáp án đúng về sắc thái hoặc câu gần nghĩa nhất:"
     }
   };
 
@@ -597,56 +618,100 @@
       modes.push({
         id: "teacher",
         featured: true,
-        tag: "⭐ CHUẨN FORM THẦY CHO (411-440)",
-        title: `Đề luyện tập chuẩn Form thầy (${teacherCount} câu)`,
-        desc: "Đầy đủ các dạng câu hỏi giống hệt đề 411-440 thầy giao: điền từ tự/tha động từ, phân biệt chữ Hán (変える/換える/代える), đồng nghĩa và cách dùng từ."
+        tag: lesson.isGrammar ? "⭐ CHUẨN FORM THẦY/CÔ (NGỮ PHÁP N3)" : "⭐ CHUẨN FORM THẦY CHO (411-440)",
+        title: `Đề luyện tập chuẩn Form thầy/cô (${teacherCount} câu)`,
+        desc: lesson.isGrammar
+          ? "Trọn bộ 20 câu đúng form đề ngữ pháp thầy/cô giao (điền mẫu ngữ pháp, chia thể kết nối, hoàn thiện vế câu) kèm giải thích chi tiết."
+          : "Đầy đủ các dạng câu hỏi giống hệt đề 411-440 thầy giao: điền từ tự/tha động từ, phân biệt chữ Hán (変える/換える/代える), đồng nghĩa và cách dùng từ."
       });
     }
-    modes.push(
-      {
-        id: "mixed",
-        featured: teacherCount === 0,
-        tag: "JLPT N3 • TỔNG HỢP 5 MONDAI",
-        title: `Đề tổng hợp (${filterQuizPool("mixed").length} câu)`,
-        desc: "Trộn đủ 5 dạng bài thi JLPT N3 (漢字読み, 表記, 文脈規定, 言い換え類義, 用法) theo phạm vi và số câu bạn chọn ở trên."
-      },
-      {
-        id: "m1",
-        tag: MONDAI_META.m1.code,
-        title: `${MONDAI_META.m1.title} (${filterQuizPool("m1").length} câu)`,
-        desc: "Luyện đọc chính xác âm Hiragana của các từ vựng Kanji trọng tâm JLPT N3."
-      },
-      {
-        id: "m2",
-        tag: MONDAI_META.m2.code,
-        title: `${MONDAI_META.m2.title} (${filterQuizPool("m2").length} câu)`,
-        desc: "Chọn Kanji đúng cho từ Hiragana & phân biệt cặp chữ Hán đồng âm (立つ/建つ, 変える/換える...)."
-      },
-      {
-        id: "m3",
-        tag: MONDAI_META.m3.code,
-        title: `${MONDAI_META.m3.title} (${filterQuizPool("m3").length} câu)`,
-        desc: "Điền từ vào chỗ trống theo ngữ cảnh, trọng tâm phân biệt Tự động từ 〈自〉, Tha động từ 〈他〉 & cụm từ cố định."
-      },
-      {
-        id: "m4",
-        tag: MONDAI_META.m4.code,
-        title: `${MONDAI_META.m4.title} (${filterQuizPool("m4").length} câu)`,
-        desc: "Tìm từ đồng nghĩa / gần nghĩa nhất chuẩn cấu trúc JLPT N3."
-      },
-      {
-        id: "m5",
-        tag: MONDAI_META.m5.code,
-        title: `${MONDAI_META.m5.title} (${filterQuizPool("m5").length} câu)`,
-        desc: "Chọn câu đặt đúng cách dùng của từ trong ngữ cảnh thực tế (giống đề thầy cho)."
-      },
-      {
-        id: "wrong",
-        tag: "ÔN TẬP THÔNG MINH (OFFLINE)",
-        title: `Làm lại các câu từng sai (${wrongCount} câu)`,
-        desc: "Tự động lưu lại các câu bạn làm sai để tập trung ôn đến khi làm đúng 100%."
-      }
-    );
+    if (lesson.isGrammar) {
+      modes.push(
+        {
+          id: "mixed",
+          featured: teacherCount === 0,
+          tag: "JLPT N3 • TỔNG HỢP NGỮ PHÁP",
+          title: `Đề tổng hợp Ngữ pháp (${filterQuizPool("mixed").length} câu)`,
+          desc: "Trộn đủ 4 dạng bài ngữ pháp JLPT N3 (Điền trống, Sắp xếp ★, Kết nối 接続, Phân biệt sắc thái) theo phạm vi bạn chọn."
+        },
+        {
+          id: "g1",
+          tag: MONDAI_META.g1.code,
+          title: `${MONDAI_META.g1.title} (${filterQuizPool("g1").length} câu)`,
+          desc: "Điền mẫu ngữ pháp hoặc vế câu thích hợp vào chỗ trống — đúng dạng ra đề của thầy/cô và đề thi thật JLPT N3."
+        },
+        {
+          id: "g2",
+          tag: MONDAI_META.g2.code,
+          title: `${MONDAI_META.g2.title} (${filterQuizPool("g2").length} câu)`,
+          desc: "Dạng bài sắp xếp câu tìm vị trí dấu sao ★ kinh điển trong kỳ thi JLPT N3."
+        },
+        {
+          id: "g3",
+          tag: MONDAI_META.g3.code,
+          title: `${MONDAI_META.g3.title} (${filterQuizPool("g3").length} câu)`,
+          desc: "Luyện ghi nhớ chắc chắn cách chia động từ / tính từ / danh từ đi trước từng mẫu câu (接続)."
+        },
+        {
+          id: "g4",
+          tag: MONDAI_META.g4.code,
+          title: `${MONDAI_META.g4.title} (${filterQuizPool("g4").length} câu)`,
+          desc: "Phân biệt các cặp mẫu ngữ pháp dễ nhầm (～ことにしている vs ～ことになっている, ～おかげで vs ～せいで...)."
+        },
+        {
+          id: "wrong",
+          tag: "ÔN TẬP THÔNG MINH (OFFLINE)",
+          title: `Làm lại các câu từng sai (${wrongCount} câu)`,
+          desc: "Tự động lưu lại các câu bạn làm sai để tập trung ôn đến khi làm đúng 100%."
+        }
+      );
+    } else {
+      modes.push(
+        {
+          id: "mixed",
+          featured: teacherCount === 0,
+          tag: "JLPT N3 • TỔNG HỢP 5 MONDAI",
+          title: `Đề tổng hợp (${filterQuizPool("mixed").length} câu)`,
+          desc: "Trộn đủ 5 dạng bài thi JLPT N3 (漢字読み, 表記, 文脈規定, 言い換え類義, 用法) theo phạm vi và số câu bạn chọn ở trên."
+        },
+        {
+          id: "m1",
+          tag: MONDAI_META.m1.code,
+          title: `${MONDAI_META.m1.title} (${filterQuizPool("m1").length} câu)`,
+          desc: "Luyện đọc chính xác âm Hiragana của các từ vựng Kanji trọng tâm JLPT N3."
+        },
+        {
+          id: "m2",
+          tag: MONDAI_META.m2.code,
+          title: `${MONDAI_META.m2.title} (${filterQuizPool("m2").length} câu)`,
+          desc: "Chọn Kanji đúng cho từ Hiragana & phân biệt cặp chữ Hán đồng âm (立つ/建つ, 変える/換える...)."
+        },
+        {
+          id: "m3",
+          tag: MONDAI_META.m3.code,
+          title: `${MONDAI_META.m3.title} (${filterQuizPool("m3").length} câu)`,
+          desc: "Điền từ vào chỗ trống theo ngữ cảnh, trọng tâm phân biệt Tự động từ 〈自〉, Tha động từ 〈他〉 & cụm từ cố định."
+        },
+        {
+          id: "m4",
+          tag: MONDAI_META.m4.code,
+          title: `${MONDAI_META.m4.title} (${filterQuizPool("m4").length} câu)`,
+          desc: "Tìm từ đồng nghĩa / gần nghĩa nhất chuẩn cấu trúc JLPT N3."
+        },
+        {
+          id: "m5",
+          tag: MONDAI_META.m5.code,
+          title: `${MONDAI_META.m5.title} (${filterQuizPool("m5").length} câu)`,
+          desc: "Chọn câu đặt đúng cách dùng của từ trong ngữ cảnh thực tế (giống đề thầy cho)."
+        },
+        {
+          id: "wrong",
+          tag: "ÔN TẬP THÔNG MINH (OFFLINE)",
+          title: `Làm lại các câu từng sai (${wrongCount} câu)`,
+          desc: "Tự động lưu lại các câu bạn làm sai để tập trung ôn đến khi làm đúng 100%."
+        }
+      );
+    }
 
     quizModeGrid.innerHTML = modes
       .map(
@@ -741,7 +806,7 @@
         return `
           <button class="option-btn ${cls}" data-opt="${idx}" ${disabled}>
             <span class="opt-num">${idx + 1}</span>
-            <span>${opt}</span>
+            <span>${renderRuby(opt)}</span>
           </button>
         `;
       })
@@ -774,7 +839,7 @@
       ${
         showFeedback
           ? `<div class="explanation-box">
-              <strong>${chosen === q.answer ? "✅ Chính xác!" : `❌ Chưa đúng — Đáp án đúng là (${q.answer + 1}) ${q.options[q.answer]}`}</strong>
+              <strong>${chosen === q.answer ? "✅ Chính xác!" : `❌ Chưa đúng — Đáp án đúng là (${q.answer + 1}) ${renderRuby(q.options[q.answer])}`}</strong>
               <div style="margin-top:4px;">${q.explanation}</div>
             </div>`
           : ""
@@ -834,8 +899,8 @@
             </div>
             <div class="example-jp" style="font-weight:700;">${q.mondai === "m1" ? q.prompt : renderRuby(q.prompt)}</div>
             <div style="font-size:0.9rem; margin-top:6px;">
-              <span>Bạn chọn: <strong>${chosen !== undefined ? q.options[chosen] : "(Bỏ trống)"}</strong></span>
-              ${!isOk ? ` • <span style="color:var(--ok);">Đáp án đúng: <strong>${q.options[q.answer]}</strong></span>` : ""}
+              <span>Bạn chọn: <strong>${chosen !== undefined ? renderRuby(q.options[chosen]) : "(Bỏ trống)"}</strong></span>
+              ${!isOk ? ` • <span style="color:var(--ok);">Đáp án đúng: <strong>${renderRuby(q.options[q.answer])}</strong></span>` : ""}
             </div>
             <div style="font-size:0.87rem; color:var(--text-muted); margin-top:4px;">💡 ${q.explanation}</div>
           </div>

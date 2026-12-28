@@ -1,4 +1,4 @@
-const CACHE_NAME = "japanese-app-offline-v4";
+const CACHE_NAME = "japanese-app-offline-v5";
 const ASSETS = [
   "./",
   "./index.html",
@@ -6,6 +6,12 @@ const ASSETS = [
   "./app.js",
   "./manifest.json",
   "./icon.svg",
+  "./data/bunpou_part1.js",
+  "./data/bunpou_part2.js",
+  "./data/bunpou_part3.js",
+  "./data/bunpou_quiz1.js",
+  "./data/bunpou_quiz2.js",
+  "./data/bunpou_quiz3.js",
   "./data/somatome_kanji_part1.js",
   "./data/somatome_kanji_part2.js",
   "./data/somatome_kanji_part3.js",
