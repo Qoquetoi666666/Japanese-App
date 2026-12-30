@@ -885,10 +885,16 @@ u {
   border-left: 4px solid var(--ta-text);
 }
 
-.kanji-block-exc {
+.kanji-block-exc.has-exc {
   grid-column: 1 / -1;
   border-left: 4px solid var(--err);
   background: var(--err-bg);
+}
+
+.kanji-block-exc.no-exc {
+  grid-column: 1 / -1;
+  border-left: 4px solid var(--border);
+  background: var(--surface-alt);
 }
 
 .kanji-block-header {

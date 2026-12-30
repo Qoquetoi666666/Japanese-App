@@ -268,12 +268,32 @@
     const total = lesson.vocab.length;
     const learnedCount = lesson.vocab.filter((w) => state.learned[getWordKey(w.id)]).length;
     const bookmarkedCount = lesson.vocab.filter((w) => state.bookmarked[getWordKey(w.id)]).length;
-    const exCount = lesson.vocab.reduce((acc, w) => acc + (w.examples ? w.examples.length : 0), 0);
+    const statExLabel = statExamples.previousElementSibling;
+    const examplesTabBtn = document.querySelector('.nav-tab[data-tab="examples"]');
+
+    if (lesson.isKanji) {
+      const compoundCount = lesson.vocab.reduce(
+        (acc, w) => acc + (w.onWords?.length || 0) + (w.kunWords?.length || 0) + (w.exceptions?.length || 0),
+        0
+      );
+      if (statExLabel) statExLabel.textContent = "Tổng từ ghép On/Kun";
+      statExamples.textContent = compoundCount;
+      if (examplesTabBtn) {
+        examplesTabBtn.style.display = "none";
+        if (examplesTabBtn.classList.contains("active")) {
+          document.querySelector('.nav-tab[data-tab="lesson"]')?.click();
+        }
+      }
+    } else {
+      const exCount = lesson.vocab.reduce((acc, w) => acc + (w.examples ? w.examples.length : 0), 0);
+      if (statExLabel) statExLabel.textContent = "Tổng câu ví dụ";
+      statExamples.textContent = exCount;
+      if (examplesTabBtn) examplesTabBtn.style.display = "";
+    }
 
     statTotal.textContent = total;
     statLearned.textContent = `${learnedCount}/${total}`;
     statBookmarked.textContent = bookmarkedCount;
-    statExamples.textContent = exCount;
   }
 
   function renderVocabList() {
@@ -304,28 +324,27 @@
               .join("")}</div>`
           : `<div style="font-size:0.84rem; color:var(--text-muted); font-style:italic;">Không có trong bài</div>`;
 
-      const excBlock =
-        w.exceptions && w.exceptions.length
-          ? `<div class="kanji-block kanji-block-exc">
-              <div class="kanji-block-header" style="color:var(--err);">
-                <span>⚠️ NGOẠI LỆ (Không theo On / Kun chuẩn)</span>
-              </div>
-              ${renderRows(w.exceptions)}
-            </div>`
-          : "";
+      const hasExc = w.exceptions && w.exceptions.length > 0;
+      const excBlock = `
+        <div class="kanji-block kanji-block-exc ${hasExc ? "has-exc" : "no-exc"}">
+          <div class="kanji-block-header" style="color:${hasExc ? "var(--err)" : "var(--text-muted)"};">
+            <span>3. Từ ngoại lệ (không thuộc On & Kun)</span>
+          </div>
+          ${hasExc ? renderRows(w.exceptions) : `<div style="font-size:0.84rem; color:var(--text-muted); font-style:italic;">Không có</div>`}
+        </div>`;
 
       return `
         <div class="kanji-sections">
           <div class="kanji-block kanji-block-on">
             <div class="kanji-block-header" style="color:var(--ji-text);">
-              <span>🔵 Âm ON (音読み)</span>
+              <span>1. Âm On (音読み)</span>
               <span class="kanji-reading-pill">${w.onReading || "—"}</span>
             </div>
             ${renderRows(w.onWords)}
           </div>
           <div class="kanji-block kanji-block-kun">
             <div class="kanji-block-header" style="color:var(--ta-text);">
-              <span>🟠 Âm KUN (訓読み)</span>
+              <span>2. Âm Kun (訓読み)</span>
               <span class="kanji-reading-pill">${w.kunReading || "—"}</span>
             </div>
             ${renderRows(w.kunWords)}
@@ -458,9 +477,9 @@
             <strong>${w.hanViet}:</strong> ${w.kanjiDetail}
           </div>
           <div style="width:100%; text-align:left; font-size:0.9rem; display:flex; flex-direction:column; gap:6px; margin-top:6px;">
-            <div><strong style="color:var(--ji-text);">🔵 ON (${w.onReading || "—"}):</strong> ${fmt(w.onWords)}</div>
-            <div><strong style="color:var(--ta-text);">🟠 KUN (${w.kunReading || "—"}):</strong> ${fmt(w.kunWords)}</div>
-            ${w.exceptions && w.exceptions.length ? `<div style="color:var(--err);"><strong>⚠️ NGOẠI LỆ:</strong> ${fmt(w.exceptions)}</div>` : ""}
+            <div><strong style="color:var(--ji-text);">1. Âm On (${w.onReading || "—"}):</strong> ${fmt(w.onWords)}</div>
+            <div><strong style="color:var(--ta-text);">2. Âm Kun (${w.kunReading || "—"}):</strong> ${fmt(w.kunWords)}</div>
+            <div style="color:${w.exceptions && w.exceptions.length ? "var(--err)" : "var(--text-muted)"};"><strong>3. Từ ngoại lệ:</strong> ${w.exceptions && w.exceptions.length ? fmt(w.exceptions) : "Không có"}</div>
           </div>
         `;
       } else {
