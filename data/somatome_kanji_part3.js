@@ -9,20 +9,21 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 176,
     kanji: "冊",
-    kana: "サツ",
+    kana: "サツ・サク",
     particle: "5画",
     type: "漢字",
     hanViet: "SÁCH",
     kanjiDetail: "冊 (SÁCH): cuốn, quyển (đơn vị đếm sách vở)",
-    onReading: "サツ",
+    onReading: "サツ・サク",
     onWords: [
       { word: "～冊", reading: "さつ", meaning: "quyển, cuốn" },
-      { word: "冊数", reading: "さっすう", meaning: "số quyển sách" }
+      { word: "冊数", reading: "さっすう", meaning: "số quyển sách" },
+      { word: "短冊", reading: "たんざく", meaning: "giấy viết điều ước (lễ Tanabata)" }
     ],
     kunReading: "",
     kunWords: [],
     exceptions: [],
-    meaning: "～冊 (さつ: quyển, cuốn) • 冊数 (さっすう: số quyển sách)",
+    meaning: "～冊 (さつ: quyển, cuốn) • 冊数 (さっすう: số quyển sách) • 短冊 (たんざく: giấy viết điều ước)",
     notes: "Tuần 4 • Ngày 1: 日用品 (Đồ dùng hàng ngày) — biến âm: 1冊 (いっさつ), 8冊 (はっさつ), 10冊 (じゅっさつ).",
     examples: []
   },
@@ -79,7 +80,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 179,
     kanji: "告",
-    kana: "コク",
+    kana: "コク・つ-げる",
     particle: "7画",
     type: "漢字",
     hanViet: "CÁO",
@@ -88,10 +89,12 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "広告", reading: "こうこく", meaning: "quảng cáo" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "つ-げる",
+    kunWords: [
+      { word: "告げる", reading: "つげる", meaning: "báo cho biết, thông báo" }
+    ],
     exceptions: [],
-    meaning: "広告 (こうこく: quảng cáo)",
+    meaning: "広告 (こうこく: quảng cáo) • 告げる (つげる: báo cho biết, thông báo)",
     notes: "Tuần 4 • Ngày 2: 広告メール (Email quảng cáo) — xuất hiện thêm ở 申告 (しんこく: khai báo, ID 195).",
     examples: []
   },
@@ -101,7 +104,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 180,
     kanji: "利",
-    kana: "リ",
+    kana: "リ・き-く",
     particle: "7画",
     type: "漢字",
     hanViet: "LỢI",
@@ -111,10 +114,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "便利(な)", reading: "べんり", meaning: "tiện lợi" },
       { word: "利用", reading: "りよう", meaning: "sử dụng, tận dụng" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "き-く",
+    kunWords: [
+      { word: "利く", reading: "きく", meaning: "có tác dụng, nhạy bén (VD: 気が利く)" }
+    ],
     exceptions: [],
-    meaning: "便利(な) (べんり: tiện lợi) • 利用 (りよう: sử dụng, tận dụng)",
+    meaning: "便利(な) (べんり: tiện lợi) • 利用 (りよう: sử dụng, tận dụng) • 利く (きく: có tác dụng, nhạy bén)",
     notes: "Tuần 4 • Ngày 2: 広告メール (Email quảng cáo) — cụm lịch sự trong email: ご利用ありがとうございます.",
     examples: []
   },
@@ -124,22 +129,25 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 181,
     kanji: "割",
-    kana: "わ-る・わ-れる",
+    kana: "カツ・わ-る・わ-れる・さ-く",
     particle: "12画",
     type: "漢字",
     hanViet: "CÁT",
     kanjiDetail: "割 (CÁT): chia ra, làm vỡ, chiết khấu, tỷ lệ",
-    onReading: "",
-    onWords: [],
-    kunReading: "わ-る・わ-れる",
+    onReading: "カツ",
+    onWords: [
+      { word: "分割", reading: "ぶんかつ", meaning: "phân chia, trả góp" }
+    ],
+    kunReading: "わ-る・わ-れる・さ-く",
     kunWords: [
       { word: "割る", reading: "わる", meaning: "làm vỡ, chia" },
       { word: "割れる", reading: "われる", meaning: "bị vỡ, nứt" },
       { word: "割合", reading: "わりあい", meaning: "tỷ lệ, phần trăm" },
-      { word: "割引", reading: "わりびき", meaning: "giảm giá, chiết khấu" }
+      { word: "割引", reading: "わりびき", meaning: "giảm giá, chiết khấu" },
+      { word: "割く", reading: "さく", meaning: "dành ra (thời gian), cắt chia" }
     ],
     exceptions: [],
-    meaning: "割る (わる: làm vỡ, chia) • 割れる (われる: bị vỡ, nứt) • 割合 (わりあい: tỷ lệ, phần trăm) • 割引 (わりびき: giảm giá, chiết khấu)",
+    meaning: "分割 (ぶんかつ: phân chia, trả góp) • 割る (わる: làm vỡ, chia) • 割れる (われる: bị vỡ, nứt) • 割合 (わりあい: tỷ lệ, phần trăm) • 割引 (わりびき: giảm giá, chiết khấu) • 割く (さく: dành ra, cắt chia)",
     notes: "Tuần 4 • Ngày 2: 広告メール (Email quảng cáo) — cặp tự/tha động từ: 割れる〈自〉↔ 割る〈他〉.",
     examples: []
   },
@@ -172,21 +180,24 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 183,
     kanji: "値",
-    kana: "ね",
+    kana: "チ・ね・あたい",
     particle: "10画",
     type: "漢字",
     hanViet: "TRỊ",
     kanjiDetail: "値 (TRỊ): giá trị, giá cả",
-    onReading: "",
-    onWords: [],
-    kunReading: "ね",
+    onReading: "チ",
+    onWords: [
+      { word: "価値", reading: "かち", meaning: "giá trị" }
+    ],
+    kunReading: "ね・あたい",
     kunWords: [
       { word: "値段", reading: "ねだん", meaning: "giá cả" },
       { word: "値上げ", reading: "ねあげ", meaning: "tăng giá" },
-      { word: "値下げ", reading: "ねさげ", meaning: "giảm giá" }
+      { word: "値下げ", reading: "ねさげ", meaning: "giảm giá" },
+      { word: "値", reading: "あたい", meaning: "giá trị, trị số" }
     ],
     exceptions: [],
-    meaning: "値段 (ねだん: giá cả) • 値上げ (ねあげ: tăng giá) ↔ 値下げ (ねさげ: giảm giá)",
+    meaning: "価値 (かち: giá trị) • 値段 (ねだん: giá cả) • 値上げ (ねあげ: tăng giá) ↔ 値下げ (ねさげ: giảm giá) • 値 (あたい: giá trị, trị số)",
     notes: "Tuần 4 • Ngày 2: 広告メール (Email quảng cáo) — cặp trái nghĩa: 値上げ ↔ 値下げ.",
     examples: []
   },
@@ -196,7 +207,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 184,
     kanji: "商",
-    kana: "ショウ",
+    kana: "ショウ・あきな-う",
     particle: "11画",
     type: "漢字",
     hanViet: "THƯƠNG",
@@ -206,10 +217,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "商品", reading: "しょうひん", meaning: "hàng hóa, sản phẩm" },
       { word: "商店", reading: "しょうてん", meaning: "cửa hàng, tiệm" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "あきな-う",
+    kunWords: [
+      { word: "商う", reading: "あきなう", meaning: "buôn bán, kinh doanh" }
+    ],
     exceptions: [],
-    meaning: "商品 (しょうひん: hàng hóa, sản phẩm) • 商店 (しょうてん: cửa hàng, tiệm)",
+    meaning: "商品 (しょうひん: hàng hóa, sản phẩm) • 商店 (しょうてん: cửa hàng, tiệm) • 商う (あきなう: buôn bán, kinh doanh)",
     notes: "Tuần 4 • Ngày 2: 広告メール (Email quảng cáo) — 値下げ商品 (sản phẩm giảm giá).",
     examples: []
   },
@@ -219,7 +232,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 185,
     kanji: "支",
-    kana: "シ",
+    kana: "シ・ささ-える",
     particle: "4画",
     type: "漢字",
     hanViet: "CHI",
@@ -229,10 +242,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "支店", reading: "してん", meaning: "chi nhánh cửa hàng (↔ 本店: cửa hàng chính)" },
       { word: "支社", reading: "ししゃ", meaning: "chi nhánh công ty (↔ 本社: trụ sở chính)" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "ささ-える",
+    kunWords: [
+      { word: "支える", reading: "ささえる", meaning: "chống đỡ, hỗ trợ, nuôi sống" }
+    ],
     exceptions: [],
-    meaning: "支店 (してん: chi nhánh cửa hàng) ↔ 本店 (ほんてん: cửa hàng chính) • 支社 (ししゃ: chi nhánh công ty) ↔ 本社 (ほんしゃ: trụ sở chính)",
+    meaning: "支店 (してん: chi nhánh cửa hàng) ↔ 本店 (ほんてん: cửa hàng chính) • 支社 (ししゃ: chi nhánh công ty) ↔ 本社 (ほんしゃ: trụ sở chính) • 支える (ささえる: chống đỡ, hỗ trợ)",
     notes: "Tuần 4 • Ngày 2: 広告メール (Email quảng cáo) — cũng dùng trong 支払い (しはらい: thanh toán).",
     examples: []
   },
@@ -265,21 +280,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 187,
     kanji: "米",
-    kana: "ベイ・こめ",
+    kana: "ベイ・マイ・こめ",
     particle: "6画",
     type: "漢字",
     hanViet: "MỄ",
     kanjiDetail: "米 (MỄ): gạo; nước Mỹ (Hoa Kỳ)",
-    onReading: "ベイ",
+    onReading: "ベイ・マイ",
     onWords: [
-      { word: "米国", reading: "べいこく", meaning: "nước Mỹ, Hoa Kỳ" }
+      { word: "米国", reading: "べいこく", meaning: "nước Mỹ, Hoa Kỳ" },
+      { word: "白米", reading: "はくまい", meaning: "gạo trắng" }
     ],
     kunReading: "こめ",
     kunWords: [
       { word: "米", reading: "こめ", meaning: "gạo" }
     ],
     exceptions: [],
-    meaning: "米国 (べいこく: nước Mỹ, Hoa Kỳ) • 米 (こめ: gạo)",
+    meaning: "米国 (べいこく: nước Mỹ, Hoa Kỳ) • 白米 (はくまい: gạo trắng) • 米 (こめ: gạo)",
     notes: "Tuần 4 • Ngày 3: 通信販売 (Mua sắm qua mạng/bưu điện) — chú ý đọc 米国 là べいこく (không phải まいこく).",
     examples: []
   },
@@ -339,13 +355,15 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 190,
     kanji: "型",
-    kana: "かた",
+    kana: "ケイ・かた",
     particle: "9画",
     type: "漢字",
     hanViet: "HÌNH",
     kanjiDetail: "型 (HÌNH): kiểu dáng, mẫu mã, khuôn mẫu",
-    onReading: "",
-    onWords: [],
+    onReading: "ケイ",
+    onWords: [
+      { word: "模型", reading: "もけい", meaning: "mô hình" }
+    ],
     kunReading: "かた",
     kunWords: [
       { word: "大型", reading: "おおがた", meaning: "cỡ lớn" },
@@ -353,7 +371,7 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "新型", reading: "しんがた", meaning: "mẫu mới, đời mới" }
     ],
     exceptions: [],
-    meaning: "大型 (おおがた: cỡ lớn) • 小型 (こがた: cỡ nhỏ) • 新型 (しんがた: mẫu mới, đời mới)",
+    meaning: "模型 (もけい: mô hình) • 大型 (おおがた: cỡ lớn) • 小型 (こがた: cỡ nhỏ) • 新型 (しんがた: mẫu mới, đời mới)",
     notes: "Tuần 4 • Ngày 3: 通信販売 (Mua sắm qua mạng/bưu điện) — khi ghép ở sau thường biến âm thành ～がた.",
     examples: []
   },
@@ -386,21 +404,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 192,
     kanji: "込",
-    kana: "こ-む",
+    kana: "こ-む・こ-める",
     particle: "5画",
     type: "漢字",
     hanViet: "NHẬP (Quốc tự)",
     kanjiDetail: "込 (Quốc tự Nhật): đi vào trong, bao gồm, đông đúc",
     onReading: "",
     onWords: [],
-    kunReading: "こ-む",
+    kunReading: "こ-む・こ-める",
     kunWords: [
       { word: "込む", reading: "こむ", meaning: "đông đúc, chật chội" },
       { word: "振り込む", reading: "ふりこむ", meaning: "chuyển khoản" },
-      { word: "税込", reading: "ぜいこみ", meaning: "đã bao gồm thuế" }
+      { word: "税込", reading: "ぜいこみ", meaning: "đã bao gồm thuế" },
+      { word: "込める", reading: "こめる", meaning: "dồn vào, gửi gắm (tình cảm)" }
     ],
     exceptions: [],
-    meaning: "込む (こむ: đông đúc, chật chội) • 振り込む (ふりこむ: chuyển khoản) • 税込 (ぜいこみ: đã bao gồm thuế)",
+    meaning: "込む (こむ: đông đúc, chật chội) • 振り込む (ふりこむ: chuyển khoản) • 税込 (ぜいこみ: đã bao gồm thuế) • 込める (こめる: dồn vào, gửi gắm)",
     notes: "Tuần 4 • Ngày 3: 通信販売 (Mua sắm qua mạng/bưu điện) — 込む (đông đúc) cũng có khi viết là 混む.",
     examples: []
   },
@@ -410,7 +429,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 193,
     kanji: "価",
-    kana: "カ",
+    kana: "カ・あたい",
     particle: "8画",
     type: "漢字",
     hanViet: "GIÁ",
@@ -420,10 +439,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "価格", reading: "かかく", meaning: "giá cả" },
       { word: "定価", reading: "ていか", meaning: "giá niêm yết, giá cố định" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "あたい",
+    kunWords: [
+      { word: "価", reading: "あたい", meaning: "giá trị, giá cả" }
+    ],
     exceptions: [],
-    meaning: "価格 (かかく: giá cả) • 定価 (ていか: giá niêm yết, giá cố định)",
+    meaning: "価格 (かかく: giá cả) • 定価 (ていか: giá niêm yết, giá cố định) • 価 (あたい: giá trị, giá cả)",
     notes: "Tuần 4 • Ngày 3: 通信販売 (Mua sắm qua mạng/bưu điện) — 税込価格 (giá đã gồm thuế).",
     examples: []
   },
@@ -433,20 +454,21 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 194,
     kanji: "格",
-    kana: "カク",
+    kana: "カク・コウ",
     particle: "10画",
     type: "漢字",
     hanViet: "CÁCH",
     kanjiDetail: "格 (CÁCH): tiêu chuẩn, tư cách, mức giá, tính cách",
-    onReading: "カク",
+    onReading: "カク・コウ",
     onWords: [
       { word: "合格", reading: "ごうかく", meaning: "đỗ, trúng tuyển" },
-      { word: "格安", reading: "かくやす", meaning: "giá siêu rẻ, hời" }
+      { word: "格安", reading: "かくやす", meaning: "giá siêu rẻ, hời" },
+      { word: "格子", reading: "こうし", meaning: "khung lưới, song cửa" }
     ],
     kunReading: "",
     kunWords: [],
     exceptions: [],
-    meaning: "合格 (ごうかく: đỗ, trúng tuyển) • 格安 (かくやす: giá siêu rẻ, hời)",
+    meaning: "合格 (ごうかく: đỗ, trúng tuyển) • 格安 (かくやす: giá siêu rẻ, hời) • 格子 (こうし: khung lưới, song cửa)",
     notes: "Tuần 4 • Ngày 3: 通信販売 (Mua sắm qua mạng/bưu điện) — chú ý đọc đặc biệt/hay nhầm: 格安 (かくやす), 性格 (せいかく).",
     examples: []
   },
@@ -484,7 +506,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 196,
     kanji: "記",
-    kana: "キ",
+    kana: "キ・しる-す",
     particle: "10画",
     type: "漢字",
     hanViet: "KÝ",
@@ -496,10 +518,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "記号", reading: "きごう", meaning: "ký hiệu" },
       { word: "記事", reading: "きじ", meaning: "bài báo" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "しる-す",
+    kunWords: [
+      { word: "記す", reading: "しるす", meaning: "ghi chép lại, viết ra" }
+    ],
     exceptions: [],
-    meaning: "記入 (きにゅう: điền vào) • 日記 (にっき: nhật ký) • 記号 (きごう: ký hiệu) • 記事 (きじ: bài báo)",
+    meaning: "記入 (きにゅう: điền vào) • 日記 (にっき: nhật ký) • 記号 (きごう: ký hiệu) • 記事 (きじ: bài báo) • 記す (しるす: ghi chép lại)",
     notes: "Tuần 4 • Ngày 4: 申込書 (Đơn đăng ký) — 記入例 (きにゅうれい: mẫu điền đơn).",
     examples: []
   },
@@ -556,21 +580,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 199,
     kanji: "歳",
-    kana: "サイ",
+    kana: "サイ・セイ",
     particle: "13画",
     type: "漢字",
     hanViet: "TUẾ",
     kanjiDetail: "歳 (TUẾ): tuổi, năm",
-    onReading: "サイ",
+    onReading: "サイ・セイ",
     onWords: [
-      { word: "～歳", reading: "さい", meaning: "... tuổi" }
+      { word: "～歳", reading: "さい", meaning: "... tuổi" },
+      { word: "お歳暮", reading: "おせいぼ", meaning: "quà biếu cuối năm" }
     ],
     kunReading: "",
     kunWords: [],
     exceptions: [
       { word: "二十歳", reading: "はたち / にじゅっさい", meaning: "20 tuổi" }
     ],
-    meaning: "～歳 (さい: ... tuổi) • 二十歳 (にじゅっさい / はたち: 20 tuổi)",
+    meaning: "～歳 (さい: ... tuổi) • お歳暮 (おせいぼ: quà biếu cuối năm) • 二十歳 (にじゅっさい / はたち: 20 tuổi)",
     notes: "Tuần 4 • Ngày 4: 申込書 (Đơn đăng ký) — chú ý cách đọc đặc biệt 二十歳 (はたち).",
     examples: []
   },
@@ -580,22 +605,23 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 200,
     kanji: "性",
-    kana: "セイ",
+    kana: "セイ・ショウ",
     particle: "8画",
     type: "漢字",
     hanViet: "TÍNH",
     kanjiDetail: "性 (TÍNH): tính chất, tính cách, giới tính",
-    onReading: "セイ",
+    onReading: "セイ・ショウ",
     onWords: [
       { word: "性別", reading: "せいべつ", meaning: "giới tính" },
       { word: "性格", reading: "せいかく", meaning: "tính cách" },
       { word: "女性", reading: "じょせい", meaning: "nữ giới" },
-      { word: "男性", reading: "だんせい", meaning: "nam giới" }
+      { word: "男性", reading: "だんせい", meaning: "nam giới" },
+      { word: "相性", reading: "あいしょう", meaning: "sự hợp nhau, độ tương hợp" }
     ],
     kunReading: "",
     kunWords: [],
     exceptions: [],
-    meaning: "性別 (せいべつ: giới tính) • 性格 (せいかく: tính cách) • 女性 (じょせい: nữ giới) • 男性 (だんせい: nam giới)",
+    meaning: "性別 (せいべつ: giới tính) • 性格 (せいかく: tính cách) • 女性 (じょせい: nữ giới) • 男性 (だんせい: nam giới) • 相性 (あいしょう: sự hợp nhau)",
     notes: "Tuần 4 • Ngày 4: 申込書 (Đơn đăng ký) — bộ 忄(tâm) + 生 (sinh).",
     examples: []
   },
@@ -605,7 +631,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 201,
     kanji: "連",
-    kana: "レン・つ-れる",
+    kana: "レン・つ-れる・つら-なる・つら-ねる",
     particle: "10画",
     type: "漢字",
     hanViet: "LIÊN",
@@ -614,13 +640,15 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "連休", reading: "れんきゅう", meaning: "kỳ nghỉ lễ liên tiếp" }
     ],
-    kunReading: "つ-れる",
+    kunReading: "つ-れる・つら-なる・つら-ねる",
     kunWords: [
       { word: "連れて行く", reading: "つれていく", meaning: "dẫn đi" },
-      { word: "連れて来る", reading: "つれてくる", meaning: "dẫn đến" }
+      { word: "連れて来る", reading: "つれてくる", meaning: "dẫn đến" },
+      { word: "連なる", reading: "つらなる", meaning: "nối tiếp nhau, trải dài" },
+      { word: "連ねる", reading: "つらねる", meaning: "xếp nối liền nhau" }
     ],
     exceptions: [],
-    meaning: "連休 (れんきゅう: kỳ nghỉ lễ liên tiếp) • 連れて行く (つれていく: dẫn đi) • 連れて来る (つれてくる: dẫn đến)",
+    meaning: "連休 (れんきゅう: kỳ nghỉ lễ liên tiếp) • 連れて行く (つれていく: dẫn đi) • 連れて来る (つれてくる: dẫn đến) • 連なる (つらなる: nối tiếp nhau) • 連ねる (つらねる: xếp nối liền nhau)",
     notes: "Tuần 4 • Ngày 4: 申込書 (Đơn đăng ký) — cũng dùng trong 連絡 (れんらく: liên lạc, ID 202).",
     examples: []
   },
@@ -630,7 +658,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 202,
     kanji: "絡",
-    kana: "ラク",
+    kana: "ラク・から-む・から-まる",
     particle: "12画",
     type: "漢字",
     hanViet: "LẠC",
@@ -639,10 +667,13 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "連絡", reading: "れんらく", meaning: "liên lạc" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "から-む・から-まる",
+    kunWords: [
+      { word: "絡む", reading: "からむ", meaning: "quấn vào, liên quan tới" },
+      { word: "絡まる", reading: "からまる", meaning: "bị quấn rối vào nhau" }
+    ],
     exceptions: [],
-    meaning: "連絡 (れんらく: liên lạc)",
+    meaning: "連絡 (れんらく: liên lạc) • 絡む (からむ: quấn vào, liên quan tới) • 絡まる (からまる: bị quấn rối vào nhau)",
     notes: "Tuần 4 • Ngày 4: 申込書 (Đơn đăng ký) — 連絡先 (れんらくさき: thông tin/địa chỉ liên lạc).",
     examples: []
   },
@@ -747,21 +778,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 207,
     kanji: "望",
-    kana: "ボウ・のぞ-む",
+    kana: "ボウ・モウ・のぞ-む",
     particle: "11画",
     type: "漢字",
     hanViet: "VỌNG",
     kanjiDetail: "望 (VỌNG): trông mong, hy vọng, nhìn về phía xa",
-    onReading: "ボウ",
+    onReading: "ボウ・モウ",
     onWords: [
-      { word: "失望", reading: "しつぼう", meaning: "thất vọng" }
+      { word: "失望", reading: "しつぼう", meaning: "thất vọng" },
+      { word: "本望", reading: "ほんもう", meaning: "nguyện vọng thiết tha, mãn nguyện" }
     ],
     kunReading: "のぞ-む",
     kunWords: [
       { word: "望む", reading: "のぞむ", meaning: "mong muốn, kỳ vọng" }
     ],
     exceptions: [],
-    meaning: "失望 (しつぼう: thất vọng) • 望む (のぞむ: mong muốn, kỳ vọng)",
+    meaning: "失望 (しつぼう: thất vọng) • 本望 (ほんもう: nguyện vọng thiết tha) • 望む (のぞむ: mong muốn, kỳ vọng)",
     notes: "Tuần 4 • Ngày 5: 注文 (Đặt hàng) — 希望 (hy vọng) ↔ 失望 (thất vọng).",
     examples: []
   },
@@ -797,7 +829,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 209,
     kanji: "換",
-    kana: "カン・か-える",
+    kana: "カン・か-える・か-わる",
     particle: "12画",
     type: "漢字",
     hanViet: "HOÁN",
@@ -806,13 +838,14 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "交換", reading: "こうかん", meaning: "trao đổi, đổi hàng" }
     ],
-    kunReading: "か-える",
+    kunReading: "か-える・か-わる",
     kunWords: [
       { word: "代金引換 (代引き)", reading: "だいきんひきかえ (だいびき)", meaning: "thanh toán khi nhận hàng" },
-      { word: "乗り換え", reading: "のりかえ", meaning: "chuyển tàu/xe" }
+      { word: "乗り換え", reading: "のりかえ", meaning: "chuyển tàu/xe" },
+      { word: "換わる", reading: "かわる", meaning: "được thay thế, chuyển đổi" }
     ],
     exceptions: [],
-    meaning: "交換 (こうかん: trao đổi, đổi hàng) • 代金引換 (だいきんひきかえ) = 代引き (だいびき: thanh toán khi nhận hàng) • 乗り換え (のりかえ: chuyển tàu/xe)",
+    meaning: "交換 (こうかん: trao đổi, đổi hàng) • 代金引換 (だいきんひきかえ) = 代引き (だいびき: thanh toán khi nhận hàng) • 乗り換え (のりかえ: chuyển tàu/xe) • 換わる (かわる: được thay thế)",
     notes: "Tuần 4 • Ngày 5: 注文 (Đặt hàng) — 乗り換え (đổi tuyến tàu) rất thường gặp hàng ngày.",
     examples: []
   },
@@ -822,7 +855,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 210,
     kanji: "額",
-    kana: "ガク",
+    kana: "ガク・ひたい",
     particle: "18画",
     type: "漢字",
     hanViet: "NGẠCH",
@@ -832,10 +865,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "金額", reading: "きんがく", meaning: "số tiền" },
       { word: "半額", reading: "はんがく", meaning: "nửa giá, giảm 50%" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "ひたい",
+    kunWords: [
+      { word: "額", reading: "ひたい", meaning: "cái trán" }
+    ],
     exceptions: [],
-    meaning: "金額 (きんがく: số tiền) • 半額 (はんがく: nửa giá, giảm 50%)",
+    meaning: "金額 (きんがく: số tiền) • 半額 (はんがく: nửa giá, giảm 50%) • 額 (ひたい: cái trán)",
     notes: "Tuần 4 • Ngày 5: 注文 (Đặt hàng) — bộ 客 + 頁.",
     examples: []
   },
@@ -845,7 +880,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 211,
     kanji: "在",
-    kana: "ザイ",
+    kana: "ザイ・あ-る",
     particle: "6画",
     type: "漢字",
     hanViet: "TẠI",
@@ -855,10 +890,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "不在", reading: "ふざい", meaning: "vắng mặt, không có ở nhà" },
       { word: "現在", reading: "げんざい", meaning: "hiện tại" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "あ-る",
+    kunWords: [
+      { word: "在る", reading: "ある", meaning: "tồn tại, hiện diện" }
+    ],
     exceptions: [],
-    meaning: "不在 (ふざい: vắng mặt, không có ở nhà) • 現在 (げんざい: hiện tại)",
+    meaning: "不在 (ふざい: vắng mặt, không có ở nhà) • 現在 (げんざい: hiện tại) • 在る (ある: tồn tại, hiện diện)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — 不在通知 (ふざいつうち).",
     examples: []
   },
@@ -868,13 +905,15 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 212,
     kanji: "取",
-    kana: "と-る",
+    kana: "シュ・と-る",
     particle: "8画",
     type: "漢字",
     hanViet: "THỦ",
     kanjiDetail: "取 (THỦ): lấy, cầm, nhận lấy",
-    onReading: "",
-    onWords: [],
+    onReading: "シュ",
+    onWords: [
+      { word: "取得", reading: "しゅとく", meaning: "đạt được, lấy được (bằng cấp, quyền)" }
+    ],
     kunReading: "と-る",
     kunWords: [
       { word: "取る", reading: "とる", meaning: "lấy, cầm" },
@@ -882,7 +921,7 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "受取人", reading: "うけとりにん", meaning: "người nhận" }
     ],
     exceptions: [],
-    meaning: "取る (とる: lấy, cầm) • 受け取る (うけとる: nhận lấy) • 受取人 (うけとりにん: người nhận)",
+    meaning: "取得 (しゅとく: đạt được, lấy được) • 取る (とる: lấy, cầm) • 受け取る (うけとる: nhận lấy) • 受取人 (うけとりにん: người nhận)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — phân biệt 受取人 (người nhận) với 差出人 (người gửi).",
     examples: []
   },
@@ -892,7 +931,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 213,
     kanji: "預",
-    kana: "ヨ・あず-ける",
+    kana: "ヨ・あず-ける・あず-かる",
     particle: "13画",
     type: "漢字",
     hanViet: "DỰ",
@@ -901,12 +940,13 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "預金", reading: "よきん", meaning: "tiền gửi tiết kiệm" }
     ],
-    kunReading: "あず-ける",
+    kunReading: "あず-ける・あず-かる",
     kunWords: [
-      { word: "預ける", reading: "あずける", meaning: "gửi gắm, ký gửi" }
+      { word: "預ける", reading: "あずける", meaning: "gửi gắm, ký gửi" },
+      { word: "預かる", reading: "あずかる", meaning: "giữ hộ, trông hộ" }
     ],
     exceptions: [],
-    meaning: "預金 (よきん: tiền gửi tiết kiệm) • 預ける (あずける: gửi gắm, ký gửi)",
+    meaning: "預金 (よきん: tiền gửi tiết kiệm) • 預ける (あずける: gửi gắm, ký gửi) • 預かる (あずかる: giữ hộ, trông hộ)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — 預ける (gửi đi) ↔ 預かる (giữ hộ).",
     examples: []
   },
@@ -916,7 +956,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 214,
     kanji: "衣",
-    kana: "イ",
+    kana: "イ・ころも",
     particle: "6画",
     type: "漢字",
     hanViet: "Y",
@@ -926,10 +966,14 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "衣類", reading: "いるい", meaning: "quần áo nói chung" },
       { word: "衣服", reading: "いふく", meaning: "y phục, quần áo" }
     ],
-    kunReading: "",
-    kunWords: [],
-    exceptions: [],
-    meaning: "衣類 (いるい: quần áo nói chung) • 衣服 (いふく: y phục, quần áo)",
+    kunReading: "ころも",
+    kunWords: [
+      { word: "衣", reading: "ころも", meaning: "áo choàng; lớp bột áo ngoài (món chiên)" }
+    ],
+    exceptions: [
+      { word: "浴衣", reading: "ゆかた", meaning: "áo Yukata (kimono mùa hè)" }
+    ],
+    meaning: "衣類 (いるい: quần áo nói chung) • 衣服 (いふく: y phục, quần áo) • 衣 (ころも: áo choàng, lớp bột áo ngoài) • 浴衣 (ゆかた: áo Yukata)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — trên giấy báo thường ghi phân loại: 食品・衣類・書類.",
     examples: []
   },
@@ -953,8 +997,10 @@ window.SOMATOME_KANJI_PART3 = [
     kunWords: [
       { word: "参る", reading: "まいる", meaning: "đi/đến - khiêm nhường ngữ" }
     ],
-    exceptions: [],
-    meaning: "参加 (さんか: tham gia) • 参考書 (さんこうしょ: sách tham khảo) • 参る (まいる: đi/đến - khiêm nhường ngữ)",
+    exceptions: [
+      { word: "人参", reading: "にんじん", meaning: "cà rốt" }
+    ],
+    meaning: "参加 (さんか: tham gia) • 参考書 (さんこうしょ: sách tham khảo) • 参る (まいる: đi/đến - khiêm nhường ngữ) • 人参 (にんじん: cà rốt)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — 参る là khiêm nhường ngữ của 行く・来る.",
     examples: []
   },
@@ -989,7 +1035,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 217,
     kanji: "勤",
-    kana: "キン・つと-める",
+    kana: "キン・つと-める・つと-まる",
     particle: "12画",
     type: "漢字",
     hanViet: "CẦN",
@@ -998,12 +1044,13 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "通勤", reading: "つうきん", meaning: "đi làm hàng ngày" }
     ],
-    kunReading: "つと-める",
+    kunReading: "つと-める・つと-まる",
     kunWords: [
-      { word: "勤める", reading: "つとめる", meaning: "làm việc tại công ty/cơ quan" }
+      { word: "勤める", reading: "つとめる", meaning: "làm việc tại công ty/cơ quan" },
+      { word: "勤まる", reading: "つとまる", meaning: "đảm đương được, làm tròn vai trò" }
     ],
     exceptions: [],
-    meaning: "通勤 (つうきん: đi làm hàng ngày) • 勤める (つとめる: làm việc tại công ty/cơ quan)",
+    meaning: "通勤 (つうきん: đi làm hàng ngày) • 勤める (つとめる: làm việc tại công ty/cơ quan) • 勤まる (つとまる: đảm đương được)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — 勤め先 (つとめさき: nơi làm việc).",
     examples: []
   },
@@ -1013,7 +1060,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 218,
     kanji: "帯",
-    kana: "タイ・おび",
+    kana: "タイ・おび・お-びる",
     particle: "10画",
     type: "漢字",
     hanViet: "ĐỚI",
@@ -1023,12 +1070,13 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "携帯(電話)", reading: "けいたい(でんわ)", meaning: "điện thoại di động" },
       { word: "時間帯", reading: "じかんたい", meaning: "khung giờ, múi giờ" }
     ],
-    kunReading: "おび",
+    kunReading: "おび・お-びる",
     kunWords: [
-      { word: "帯", reading: "おび", meaning: "đai thắt lưng kimono" }
+      { word: "帯", reading: "おび", meaning: "đai thắt lưng kimono" },
+      { word: "帯びる", reading: "おびる", meaning: "mang theo, đượm (vẻ/màu sắc)" }
     ],
     exceptions: [],
-    meaning: "携帯(電話) (けいたい(でんわ): điện thoại di động) • 時間帯 (じかんたい: khung giờ, múi giờ) • 帯 (おび: đai thắt lưng kimono)",
+    meaning: "携帯(電話) (けいたい(でんわ): điện thoại di động) • 時間帯 (じかんたい: khung giờ, múi giờ) • 帯 (おび: đai thắt lưng kimono) • 帯びる (おびる: mang theo, đượm)",
     notes: "Tuần 4 • Ngày 6: 不在通知 (Giấy báo vắng nhà) — 携帯 còn có nghĩa là mang theo bên người.",
     examples: []
   },
@@ -1038,20 +1086,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 219,
     kanji: "細",
-    kana: "ほそ-い・こま-かい",
+    kana: "サイ・ほそ-い・こま-かい",
     particle: "11画",
     type: "漢字",
     hanViet: "TẾ",
     kanjiDetail: "細 (TẾ): nhỏ mảnh, thon gầy; chi tiết, tỉ mỉ",
-    onReading: "",
-    onWords: [],
+    onReading: "サイ",
+    onWords: [
+      { word: "詳細", reading: "しょうさい", meaning: "chi tiết, tường tận" }
+    ],
     kunReading: "ほそ-い・こま-かい",
     kunWords: [
       { word: "細い", reading: "ほそい", meaning: "mảnh, thon, gầy" },
       { word: "細かい", reading: "こまかい", meaning: "nhỏ nhặt, chi tiết, tiền lẻ" }
     ],
     exceptions: [],
-    meaning: "細い (ほそい: mảnh, thon, gầy) • 細かい (こまかい: nhỏ nhặt, chi tiết, tiền lẻ)",
+    meaning: "詳細 (しょうさい: chi tiết, tường tận) • 細い (ほそい: mảnh, thon, gầy) • 細かい (こまかい: nhỏ nhặt, chi tiết, tiền lẻ)",
     notes: "Tuần 4 • Quiz ④: 読みはどちら？ — phân biệt 細い (mảnh/hẹp) và 細かい (chi tiết/vụn).",
     examples: []
   },
@@ -1061,13 +1111,15 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 220,
     kanji: "戸",
-    kana: "と",
+    kana: "コ・と",
     particle: "4画",
     type: "漢字",
     hanViet: "HỘ",
     kanjiDetail: "戸 (HỘ): cánh cửa, cửa nhà",
-    onReading: "",
-    onWords: [],
+    onReading: "コ",
+    onWords: [
+      { word: "戸籍", reading: "こせき", meaning: "hộ khẩu, hộ tịch" }
+    ],
     kunReading: "と",
     kunWords: [
       { word: "戸", reading: "と", meaning: "cánh cửa" },
@@ -1076,7 +1128,7 @@ window.SOMATOME_KANJI_PART3 = [
     exceptions: [
       { word: "雨戸", reading: "あまど", meaning: "cửa chớp chắn mưa" }
     ],
-    meaning: "戸 (と: cánh cửa) • 雨戸 (あまど: cửa chớp chắn mưa) • 戸だな (とだな: tủ chén, tủ tường)",
+    meaning: "戸籍 (こせき: hộ khẩu, hộ tịch) • 戸 (と: cánh cửa) • 雨戸 (あまど: cửa chớp chắn mưa) • 戸だな (とだな: tủ chén, tủ tường)",
     notes: "Tuần 4 • Quiz ④: 読みはどちら？ — chú ý 雨戸 đọc là あまど (không phải あめと).",
     examples: []
   },
@@ -1137,7 +1189,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 223,
     kanji: "角",
-    kana: "カク・かど",
+    kana: "カク・かど・つの",
     particle: "7画",
     type: "漢字",
     hanViet: "GIÁC",
@@ -1148,12 +1200,13 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "三角形", reading: "さんかくけい", meaning: "hình tam giác" },
       { word: "四角い", reading: "しかくい", meaning: "hình vuông" }
     ],
-    kunReading: "かど",
+    kunReading: "かど・つの",
     kunWords: [
-      { word: "角", reading: "かど", meaning: "góc đường, góc bàn" }
+      { word: "角", reading: "かど", meaning: "góc đường, góc bàn" },
+      { word: "角", reading: "つの", meaning: "cái sừng (động vật)" }
     ],
     exceptions: [],
-    meaning: "角度 (かくど: góc độ) • 三角形 (さんかくけい: hình tam giác) • 四角い (しかくい: hình vuông) • 角 (かど: góc đường, góc bàn)",
+    meaning: "角度 (かくど: góc độ) • 三角形 (さんかくけい: hình tam giác) • 四角い (しかくい: hình vuông) • 角 (かど: góc đường, góc bàn / つの: cái sừng)",
     notes: "Tuần 4 • Quiz ④: 読みはどちら？ — 四角 (しかく) đọc âm On カク, đứng một mình chỉ góc đường đọc かど.",
     examples: []
   },
@@ -1177,8 +1230,10 @@ window.SOMATOME_KANJI_PART3 = [
     kunWords: [
       { word: "夫", reading: "おっと", meaning: "chồng" }
     ],
-    exceptions: [],
-    meaning: "夫妻 (ふさい: vợ chồng) • 夫婦 (ふうふ: cặp vợ chồng) • 夫 (おっと: chồng)",
+    exceptions: [
+      { word: "丈夫(な)", reading: "じょうぶ", meaning: "bền chắc, khỏe mạnh" }
+    ],
+    meaning: "夫妻 (ふさい: vợ chồng) • 夫婦 (ふうふ: cặp vợ chồng) • 夫 (おっと: chồng) • 丈夫(な) (じょうぶ: bền chắc, khỏe mạnh)",
     notes: "Tuần 4 • Quiz ④: 読みはどちら？ — chú ý trường âm: 夫婦 (ふうふ) có う, còn 夫妻 (ふさい) không có う.",
     examples: []
   },
@@ -1188,7 +1243,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 225,
     kanji: "苦",
-    kana: "ク・くる-しい・にが-い",
+    kana: "ク・くる-しい・にが-い・くる-しむ・くる-しめる",
     particle: "8画",
     type: "漢字",
     hanViet: "KHỔ",
@@ -1197,14 +1252,16 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "苦労", reading: "くろう", meaning: "vất vả, gian khổ" }
     ],
-    kunReading: "くる-しい・にが-い",
+    kunReading: "くる-しい・にが-い・くる-しむ・くる-しめる",
     kunWords: [
       { word: "苦しい", reading: "くるしい", meaning: "đau khổ, khó thở" },
       { word: "苦い", reading: "にがい", meaning: "đắng" },
-      { word: "苦手(な)", reading: "にがて", meaning: "kém, không giỏi" }
+      { word: "苦手(な)", reading: "にがて", meaning: "kém, không giỏi" },
+      { word: "苦しむ", reading: "くるしむ", meaning: "chịu khổ, đau khổ" },
+      { word: "苦しめる", reading: "くるしめる", meaning: "làm khổ, hành hạ" }
     ],
     exceptions: [],
-    meaning: "苦労 (くろう: vất vả, gian khổ) • 苦しい (くるしい: đau khổ, khó thở) • 苦い (にがい: đắng) • 苦手(な) (にがて: kém, không giỏi)",
+    meaning: "苦労 (くろう: vất vả, gian khổ) • 苦しい (くるしい: đau khổ, khó thở) • 苦い (にがい: đắng) • 苦手(な) (にがて: kém, không giỏi) • 苦しむ (くるしむ: chịu khổ) • 苦しめる (くるしめる: làm khổ)",
     notes: "Tuần 4 • Quiz ④: 読みはどちら？ — phân biệt 苦い (にがい: đắng) và 苦しい (くるしい: đau khổ).",
     examples: []
   },
@@ -1214,19 +1271,20 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 226,
     kanji: "礼",
-    kana: "レイ",
+    kana: "レイ・ライ",
     particle: "5画",
     type: "漢字",
     hanViet: "LỄ",
     kanjiDetail: "礼 (LỄ): lễ nghi, lời cảm ơn, quà tạ lễ",
-    onReading: "レイ",
+    onReading: "レイ・ライ",
     onWords: [
-      { word: "お礼", reading: "おれい", meaning: "lời cảm ơn, quà cảm ơn" }
+      { word: "お礼", reading: "おれい", meaning: "lời cảm ơn, quà cảm ơn" },
+      { word: "礼拝", reading: "らいはい", meaning: "lễ bái, cầu nguyện" }
     ],
     kunReading: "",
     kunWords: [],
     exceptions: [],
-    meaning: "お礼 (おれい: lời cảm ơn, quà cảm ơn)",
+    meaning: "お礼 (おれい: lời cảm ơn, quà cảm ơn) • 礼拝 (らいはい: lễ bái, cầu nguyện)",
     notes: "Tuần 5 • Ngày 1: メールを送る (Gửi email) — cũng dùng trong 失礼 (しつれい: thất lễ, ID 229).",
     examples: []
   },
@@ -1258,7 +1316,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 228,
     kanji: "遅",
-    kana: "チ・おそ-い・おく-れる",
+    kana: "チ・おそ-い・おく-れる・おく-らす",
     particle: "12画",
     type: "漢字",
     hanViet: "TRÌ",
@@ -1267,13 +1325,14 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "遅刻", reading: "ちこく", meaning: "đi muộn, trễ giờ" }
     ],
-    kunReading: "おそ-い・おく-れる",
+    kunReading: "おそ-い・おく-れる・おく-らす",
     kunWords: [
       { word: "遅い", reading: "おそい", meaning: "chậm, muộn" },
-      { word: "遅れる", reading: "おくれる", meaning: "bị trễ, muộn" }
+      { word: "遅れる", reading: "おくれる", meaning: "bị trễ, muộn" },
+      { word: "遅らす", reading: "おくらす", meaning: "làm chậm lại, lùi lại" }
     ],
     exceptions: [],
-    meaning: "遅刻 (ちこく: đi muộn, trễ giờ) • 遅い (おそい: chậm, muộn) • 遅れる (おくれる: bị trễ, muộn)",
+    meaning: "遅刻 (ちこく: đi muộn, trễ giờ) • 遅い (おそい: chậm, muộn) • 遅れる (おくれる: bị trễ, muộn) • 遅らす (おくらす: làm chậm lại, lùi lại)",
     notes: "Tuần 5 • Ngày 1: メールを送る (Gửi email) — chú ý 遅い (おそい) và 遅れる (おくれる) khác âm đọc Kun.",
     examples: []
   },
@@ -1283,7 +1342,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 229,
     kanji: "失",
-    kana: "シツ",
+    kana: "シツ・うしな-う",
     particle: "5画",
     type: "漢字",
     hanViet: "THẤT",
@@ -1294,10 +1353,12 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "失礼する", reading: "しつれいする", meaning: "xin phép về / làm phiền" },
       { word: "失敗", reading: "しっぱい", meaning: "thất bại, sai sót" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "うしな-う",
+    kunWords: [
+      { word: "失う", reading: "うしなう", meaning: "đánh mất, mất đi" }
+    ],
     exceptions: [],
-    meaning: "失礼(な) (しつれい: thất lễ, bất lịch sự) • 失礼する (しつれいする: xin phép về / làm phiền) • 失敗 (しっぱい: thất bại, sai sót)",
+    meaning: "失礼(な) (しつれい: thất lễ, bất lịch sự) • 失礼する (しつれいする: xin phép về / làm phiền) • 失敗 (しっぱい: thất bại, sai sót) • 失う (うしなう: đánh mất)",
     notes: "Tuần 5 • Ngày 1: メールを送る (Gửi email) — 失礼しました (xin lỗi vì sự thất lễ).",
     examples: []
   },
@@ -1307,20 +1368,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 230,
     kanji: "汗",
-    kana: "あせ",
+    kana: "カン・あせ",
     particle: "6画",
     type: "漢字",
     hanViet: "HÃN",
     kanjiDetail: "汗 (HÃN): mồ hôi",
-    onReading: "",
-    onWords: [],
+    onReading: "カン",
+    onWords: [
+      { word: "発汗", reading: "はっかん", meaning: "sự tiết mồ hôi" }
+    ],
     kunReading: "あせ",
     kunWords: [
       { word: "汗", reading: "あせ", meaning: "mồ hôi" },
       { word: "汗をかく", reading: "あせをかく", meaning: "đổ mồ hôi" }
     ],
     exceptions: [],
-    meaning: "汗 (あせ: mồ hôi) • 汗をかく (あせをかく: đổ mồ hôi)",
+    meaning: "発汗 (はっかん: sự tiết mồ hôi) • 汗 (あせ: mồ hôi) • 汗をかく (あせをかく: đổ mồ hôi)",
     notes: "Tuần 5 • Ngày 1: メールを送る (Gửi email) — cụm cố định: 汗をかく (đổ mồ hôi).",
     examples: []
   },
@@ -1353,20 +1416,22 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 232,
     kanji: "涙",
-    kana: "なみだ",
+    kana: "ルイ・なみだ",
     particle: "10画",
     type: "漢字",
     hanViet: "LỆ",
     kanjiDetail: "涙 (LỆ): nước mắt",
-    onReading: "",
-    onWords: [],
+    onReading: "ルイ",
+    onWords: [
+      { word: "感涙", reading: "かんるい", meaning: "nước mắt cảm động" }
+    ],
     kunReading: "なみだ",
     kunWords: [
       { word: "涙", reading: "なみだ", meaning: "nước mắt" },
       { word: "涙を流す", reading: "なみだをながす", meaning: "rơi nước mắt, khóc" }
     ],
     exceptions: [],
-    meaning: "涙 (なみだ: nước mắt) • 涙を流す (なみだをながす: rơi nước mắt, khóc)",
+    meaning: "感涙 (かんるい: nước mắt cảm động) • 涙 (なみだ: nước mắt) • 涙を流す (なみだをながす: rơi nước mắt, khóc)",
     notes: "Tuần 5 • Ngày 1: メールを送る (Gửi email) — bộ 氵(thủy) + 戻 (lệ).",
     examples: []
   },
@@ -1376,13 +1441,15 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 233,
     kanji: "笑",
-    kana: "わら-う・え-む",
+    kana: "ショウ・わら-う・え-む",
     particle: "10画",
     type: "漢字",
     hanViet: "TIẾU",
     kanjiDetail: "笑 (TIẾU): cười, mỉm cười, tiếng cười",
-    onReading: "",
-    onWords: [],
+    onReading: "ショウ",
+    onWords: [
+      { word: "爆笑", reading: "ばくしょう", meaning: "cười phá lên, cười lớn" }
+    ],
     kunReading: "わら-う・え-む",
     kunWords: [
       { word: "笑う", reading: "わらう", meaning: "cười" },
@@ -1391,7 +1458,7 @@ window.SOMATOME_KANJI_PART3 = [
     exceptions: [
       { word: "笑顔", reading: "えがお", meaning: "nụ cười, gương mặt tươi cười" }
     ],
-    meaning: "笑う (わらう: cười) • 笑い (わらい: tiếng cười) • 笑顔 (えがお: nụ cười, gương mặt tươi cười)",
+    meaning: "爆笑 (ばくしょう: cười phá lên, cười lớn) • 笑う (わらう: cười) • 笑い (わらい: tiếng cười) • 笑顔 (えがお: nụ cười, gương mặt tươi cười)",
     notes: "Tuần 5 • Ngày 1: メールを送る (Gửi email) — chú ý 笑顔 đọc là えがお.",
     examples: []
   },
@@ -1401,7 +1468,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 234,
     kanji: "調",
-    kana: "チョウ・しら-べる",
+    kana: "チョウ・しら-べる・ととの-う・ととの-える",
     particle: "15画",
     type: "漢字",
     hanViet: "ĐIỀU",
@@ -1411,12 +1478,14 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "調子", reading: "ちょうし", meaning: "tình trạng, thể trạng" },
       { word: "強調", reading: "きょうちょう", meaning: "nhấn mạnh" }
     ],
-    kunReading: "しら-べる",
+    kunReading: "しら-べる・ととの-う・ととの-える",
     kunWords: [
-      { word: "調べる", reading: "しらべる", meaning: "điều tra, tra cứu" }
+      { word: "調べる", reading: "しらべる", meaning: "điều tra, tra cứu" },
+      { word: "調う", reading: "ととのう", meaning: "được sắp xếp ổn thỏa, chỉnh tề" },
+      { word: "調える", reading: "ととのえる", meaning: "chuẩn bị, điều chỉnh cho ngay ngắn" }
     ],
     exceptions: [],
-    meaning: "調子 (ちょうし: tình trạng, thể trạng) • 強調 (きょうちょう: nhấn mạnh) • 調べる (しらべる: điều tra, tra cứu)",
+    meaning: "調子 (ちょうし: tình trạng, thể trạng) • 強調 (きょうちょう: nhấn mạnh) • 調べる (しらべる: điều tra, tra cứu) • 調う (ととのう: được sắp xếp ổn thỏa) • 調える (ととのえる: chuẩn bị, điều chỉnh)",
     notes: "Tuần 5 • Ngày 2: アンケート (Phiếu khảo sát) — cũng dùng trong 調査 (ちょうさ: điều tra, ID 235).",
     examples: []
   },
@@ -1473,7 +1542,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 237,
     kanji: "難",
-    kana: "ナン・むずか-しい",
+    kana: "ナン・むずか-しい・かた-い",
     particle: "18画",
     type: "漢字",
     hanViet: "NAN",
@@ -1483,12 +1552,13 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "困難(な)", reading: "こんなん", meaning: "khó khăn" },
       { word: "難問", reading: "なんもん", meaning: "câu hỏi khó, vấn đề hóc búa" }
     ],
-    kunReading: "むずか-しい",
+    kunReading: "むずか-しい・かた-い",
     kunWords: [
-      { word: "難しい", reading: "むずかしい", meaning: "khó" }
+      { word: "難しい", reading: "むずかしい", meaning: "khó" },
+      { word: "有り難い", reading: "ありがたい", meaning: "đáng biết ơn, quý hóa" }
     ],
     exceptions: [],
-    meaning: "困難(な) (こんなん: khó khăn) • 難問 (なんもん: câu hỏi khó, vấn đề hóc búa) • 難しい (むずかしい: khó)",
+    meaning: "困難(な) (こんなん: khó khăn) • 難問 (なんもん: câu hỏi khó, vấn đề hóc búa) • 難しい (むずかしい: khó) • 有り難い (ありがたい: đáng biết ơn)",
     notes: "Tuần 5 • Ngày 2: アンケート (Phiếu khảo sát) — 難しい ↔ 簡単(な) (đơn giản).",
     examples: []
   },
@@ -1566,20 +1636,21 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 241,
     kanji: "想",
-    kana: "ソウ",
+    kana: "ソウ・ソ",
     particle: "13画",
     type: "漢字",
     hanViet: "TƯỞNG",
     kanjiDetail: "想 (TƯỞNG): suy nghĩ, tưởng tượng, cảm tưởng",
-    onReading: "ソウ",
+    onReading: "ソウ・ソ",
     onWords: [
       { word: "感想", reading: "かんそう", meaning: "cảm tưởng, cảm nhận" },
-      { word: "予想", reading: "よそう", meaning: "dự đoán, dự kiến" }
+      { word: "予想", reading: "よそう", meaning: "dự đoán, dự kiến" },
+      { word: "愛想", reading: "あいそ", meaning: "sự niềm nở, thái độ thân thiện" }
     ],
     kunReading: "",
     kunWords: [],
     exceptions: [],
-    meaning: "感想 (かんそう: cảm tưởng, cảm nhận) • 予想 (よそう: dự đoán, dự kiến)",
+    meaning: "感想 (かんそう: cảm tưởng, cảm nhận) • 予想 (よそう: dự đoán, dự kiến) • 愛想 (あいそ: sự niềm nở, thân thiện)",
     notes: "Tuần 5 • Ngày 2: アンケート (Phiếu khảo sát) — bộ 相 + 心.",
     examples: []
   },
@@ -1589,7 +1660,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 242,
     kanji: "練",
-    kana: "レン",
+    kana: "レン・ね-る",
     particle: "14画",
     type: "漢字",
     hanViet: "LUYỆN",
@@ -1598,10 +1669,12 @@ window.SOMATOME_KANJI_PART3 = [
     onWords: [
       { word: "練習", reading: "れんしゅう", meaning: "luyện tập" }
     ],
-    kunReading: "",
-    kunWords: [],
+    kunReading: "ね-る",
+    kunWords: [
+      { word: "練る", reading: "ねる", meaning: "nhào nặn; trau chuốt (kế hoạch)" }
+    ],
     exceptions: [],
-    meaning: "練習 (れんしゅう: luyện tập)",
+    meaning: "練習 (れんしゅう: luyện tập) • 練る (ねる: nhào nặn, trau chuốt)",
     notes: "Tuần 5 • Ngày 3: 日本語クラス (Lớp học tiếng Nhật) — 練習問題 (bài tập luyện tập).",
     examples: []
   },
@@ -1626,8 +1699,10 @@ window.SOMATOME_KANJI_PART3 = [
     kunWords: [
       { word: "最も", reading: "もっとも", meaning: "nhất, hơn hết" }
     ],
-    exceptions: [],
-    meaning: "最近 (さいきん: gần đây) • 最初 (さいしょ: ban đầu, đầu tiên) • 最後 (さいご: cuối cùng) • 最も (もっとも: nhất, hơn hết)",
+    exceptions: [
+      { word: "最寄り", reading: "もより", meaning: "gần nhất (VD: 最寄り駅: ga gần nhất)" }
+    ],
+    meaning: "最近 (さいきん: gần đây) • 最初 (さいしょ: ban đầu, đầu tiên) • 最後 (さいご: cuối cùng) • 最も (もっとも: nhất, hơn hết) • 最寄り (もより: gần nhất)",
     notes: "Tuần 5 • Ngày 3: 日本語クラス (Lớp học tiếng Nhật) — 最も hay dùng trong văn viết và đề thi JLPT.",
     examples: []
   },
@@ -1685,13 +1760,15 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 246,
     kanji: "違",
-    kana: "ちが-う・ちが-える",
+    kana: "イ・ちが-う・ちが-える",
     particle: "13画",
     type: "漢字",
     hanViet: "VI",
     kanjiDetail: "違 (VI): khác biệt, sai khác, nhầm lẫn",
-    onReading: "",
-    onWords: [],
+    onReading: "イ",
+    onWords: [
+      { word: "違反", reading: "いはん", meaning: "vi phạm" }
+    ],
     kunReading: "ちが-う・ちが-える",
     kunWords: [
       { word: "違う", reading: "ちがう", meaning: "khác, sai" },
@@ -1700,7 +1777,7 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "間違える", reading: "まちがえる", meaning: "làm sai, nhầm" }
     ],
     exceptions: [],
-    meaning: "違う (ちがう: khác, sai) • 間違い (まちがい: lỗi sai, nhầm lẫn) • 間違う (まちがう: nhầm lẫn) • 間違える (まちがえる: làm sai, nhầm)",
+    meaning: "違反 (いはん: vi phạm) • 違う (ちがう: khác, sai) • 間違い (まちがい: lỗi sai, nhầm lẫn) • 間違う (まちがう: nhầm lẫn) • 間違える (まちがえる: làm sai, nhầm)",
     notes: "Tuần 5 • Ngày 3: 日本語クラス (Lớp học tiếng Nhật) — 下線部の間違いを直しなさい (hãy sửa lỗi sai ở phần gạch chân).",
     examples: []
   },
@@ -1710,23 +1787,27 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 247,
     kanji: "直",
-    kana: "チョク・なお-る・なお-す",
+    kana: "チョク・ジキ・なお-る・なお-す・ただ-ちに",
     particle: "8画",
     type: "漢字",
     hanViet: "TRỰC",
     kanjiDetail: "直 (TRỰC): thẳng, trực tiếp; sửa chữa, chỉnh đốn",
-    onReading: "チョク",
+    onReading: "チョク・ジキ",
     onWords: [
       { word: "直線", reading: "ちょくせん", meaning: "đường thẳng" },
-      { word: "直接", reading: "ちょくせつ", meaning: "trực tiếp" }
+      { word: "直接", reading: "ちょくせつ", meaning: "trực tiếp" },
+      { word: "正直(な)", reading: "しょうじき", meaning: "thật thà, trung thực" }
     ],
-    kunReading: "なお-る・なお-す",
+    kunReading: "なお-る・なお-す・ただ-ちに",
     kunWords: [
       { word: "直る", reading: "なおる", meaning: "được sửa xong" },
-      { word: "直す", reading: "なおす", meaning: "sửa chữa, chỉnh sửa" }
+      { word: "直す", reading: "なおす", meaning: "sửa chữa, chỉnh sửa" },
+      { word: "直ちに", reading: "ただちに", meaning: "ngay lập tức" }
     ],
-    exceptions: [],
-    meaning: "直線 (ちょくせん: đường thẳng) • 直接 (ちょくせつ: trực tiếp) • 直る (なおる: được sửa xong) • 直す (なおす: sửa chữa, chỉnh sửa)",
+    exceptions: [
+      { word: "真っ直ぐ", reading: "まっすぐ", meaning: "thẳng, đi thẳng" }
+    ],
+    meaning: "直線 (ちょくせん: đường thẳng) • 直接 (ちょくせつ: trực tiếp) • 正直(な) (しょうじき: thật thà, trung thực) • 直る (なおる: được sửa xong) • 直す (なおす: sửa chữa, chỉnh sửa) • 直ちに (ただちに: ngay lập tức) • 真っ直ぐ (まっすぐ: thẳng)",
     notes: "Tuần 5 • Ngày 3: 日本語クラス (Lớp học tiếng Nhật) — cặp tự/tha động từ: 直る〈自〉↔ 直す〈他〉.",
     examples: []
   },
@@ -1784,7 +1865,7 @@ window.SOMATOME_KANJI_PART3 = [
   {
     id: 250,
     kanji: "宿",
-    kana: "シュク・やど",
+    kana: "シュク・やど・やど-る・やど-す",
     particle: "11画",
     type: "漢字",
     hanViet: "TÚC",
@@ -1794,12 +1875,14 @@ window.SOMATOME_KANJI_PART3 = [
       { word: "宿題", reading: "しゅくだい", meaning: "bài tập về nhà" },
       { word: "下宿", reading: "げしゅく", meaning: "nhà trọ, ở trọ" }
     ],
-    kunReading: "やど",
+    kunReading: "やど・やど-る・やど-す",
     kunWords: [
-      { word: "宿", reading: "やど", meaning: "nhà trọ, quán trọ" }
+      { word: "宿", reading: "やど", meaning: "nhà trọ, quán trọ" },
+      { word: "宿る", reading: "やどる", meaning: "trú ngụ, ẩn chứa" },
+      { word: "宿す", reading: "やどす", meaning: "chứa đựng, mang trong mình" }
     ],
     exceptions: [],
-    meaning: "宿題 (しゅくだい: bài tập về nhà) • 下宿 (げしゅく: nhà trọ, ở trọ) • 宿 (やど: nhà trọ, quán trọ)",
+    meaning: "宿題 (しゅくだい: bài tập về nhà) • 下宿 (げしゅく: nhà trọ, ở trọ) • 宿 (やど: nhà trọ, quán trọ) • 宿る (やどる: trú ngụ, ẩn chứa) • 宿す (やどす: chứa đựng)",
     notes: "Tuần 5 • Ngày 3: 日本語クラス (Lớp học tiếng Nhật) — chú ý 下宿 đọc là げしゅく.",
     examples: []
   }
