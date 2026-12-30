@@ -306,6 +306,80 @@
       return;
     }
 
+    const lesson = getCurrentLesson();
+    if (lesson.isKanji) {
+      const renderCellWords = (list) =>
+        list && list.length
+          ? `<div class="kt-list">${list
+              .map(
+                (item) => `
+              <div class="kt-item">
+                <div>
+                  <span class="kt-word">${item.word}</span>
+                  <span class="kt-kana">(${item.reading})</span>
+                  <span class="kt-vi">— ${item.meaning}</span>
+                </div>
+                <button class="kt-speak speak-word-btn" data-word="${encodeURIComponent(item.reading)}" title="Phát âm">🔊</button>
+              </div>`
+              )
+              .join("")}</div>`
+          : `<span class="kt-empty">—</span>`;
+
+      const rowsHTML = items
+        .map((w) => {
+          const isLearned = !!state.learned[getWordKey(w.id)];
+          const isStar = !!state.bookmarked[getWordKey(w.id)];
+          const hasExc = w.exceptions && w.exceptions.length > 0;
+
+          return `
+            <tr class="${isLearned ? "learned" : ""} ${isStar ? "bookmarked" : ""}" data-id="${w.id}">
+              <td class="kt-kanji-cell">
+                <div class="kt-kanji-top">
+                  <span class="vocab-num">#${w.id}</span>
+                  <span class="kt-char">${w.kanji}</span>
+                  <span class="badge badge-han">${w.hanViet}</span>
+                </div>
+                <div style="font-size:0.78rem; color:var(--text-muted);">${w.particle || ""} • ${w.notes || ""}</div>
+                <div class="kt-meaning">${w.kanjiDetail}</div>
+                <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                  <button class="mini-btn star-btn ${isStar ? "star" : ""}" data-id="${w.id}" title="Đánh dấu ôn kỹ">${isStar ? "★" : "☆"}</button>
+                  <button class="mini-btn learn-btn ${isLearned ? "done" : ""}" data-id="${w.id}">${isLearned ? "✓ Thuộc" : "Thuộc"}</button>
+                </div>
+              </td>
+              <td>
+                ${w.onReading ? `<div class="kt-reading kt-reading-on">${w.onReading}</div>` : ""}
+                ${renderCellWords(w.onWords)}
+              </td>
+              <td>
+                ${w.kunReading ? `<div class="kt-reading kt-reading-kun">${w.kunReading}</div>` : ""}
+                ${renderCellWords(w.kunWords)}
+              </td>
+              <td class="kt-exc-cell ${hasExc ? "has-exc" : ""}">
+                ${hasExc ? renderCellWords(w.exceptions) : `<span class="kt-empty">Không có</span>`}
+              </td>
+            </tr>
+          `;
+        })
+        .join("");
+
+      vocabList.innerHTML = `
+        <div class="kanji-table-wrap">
+          <table class="kanji-table">
+            <thead>
+              <tr>
+                <th>Hán tự & Nghĩa</th>
+                <th class="col-on">1. Âm On (音読み)</th>
+                <th class="col-kun">2. Âm Kun (訓読み)</th>
+                <th class="col-exc">3. Ngoại lệ (không On/Kun)</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHTML}</tbody>
+          </table>
+        </div>
+      `;
+      return;
+    }
+
     function renderKanjiSections(w) {
       const renderRows = (list) =>
         list && list.length
